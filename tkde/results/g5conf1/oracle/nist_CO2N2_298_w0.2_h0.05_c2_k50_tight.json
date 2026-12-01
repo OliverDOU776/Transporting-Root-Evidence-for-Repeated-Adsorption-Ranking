@@ -1,0 +1,26 @@
+{
+ "src": "nist",
+ "fam": "CO2/N2",
+ "T": 298,
+ "window": "w0.2_h0.05_c2",
+ "k": 50,
+ "mode": "tight",
+ "intractable": true,
+ "reason": "oracle exceeded 1200 s of CPU time",
+ "stats": {
+  "boxes": 1056864,
+  "leaves": 83504,
+  "split_cmax": 349260,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 172690,
+  "traps": 187092,
+  "max_lines_leaf": 8,
+  "max_cpp_leaf": 40,
+  "consist_checked": 13732,
+  "consist_viol": 0,
+  "area_sum": 0.00012733241386397615,
+  "eval_points": 186422
+ },
+ "finished_utc": "2026-11-28T03:49:32Z"
+}

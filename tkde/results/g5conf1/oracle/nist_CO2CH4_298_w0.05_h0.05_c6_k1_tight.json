@@ -1,0 +1,114 @@
+{
+ "src": "nist",
+ "fam": "CO2/CH4",
+ "T": 298,
+ "window": "w0.05_h0.05_c6",
+ "win": [
+  0.21114601922075563,
+  0.29825167954695503,
+  0.09080909003076001,
+  0.13980909003076003
+ ],
+ "k": 1,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.01917397786905418,
+   0.19197204135170146
+  ],
+  [
+   0.02952013281087121,
+   0.18162588640988442
+  ],
+  [
+   0.04169829591760563,
+   0.25655338362934943
+  ],
+  [
+   0.027083963619804825,
+   0.2711677159271502
+  ]
+ ],
+ "areaQ": 0.0010870998615352932,
+ "n_answers": 1,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    222
+   ],
+   "area": 0.0010870998615352921,
+   "area_rel": 0.999999999999999,
+   "feed": [
+    0.03454253444720161,
+    0.25727186492198306
+   ],
+   "feed_trap_area": 2.253584041096129e-05
+  }
+ ],
+ "area_sum_rel_err": -7.978675820668792e-16,
+ "stats": {
+  "boxes": 64,
+  "leaves": 64,
+  "split_cmax": 0,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 128,
+  "traps": 217,
+  "max_lines_leaf": 2,
+  "max_cpp_leaf": 11,
+  "consist_checked": 73,
+  "consist_viol": 0,
+  "area_sum": 0.0010870998615352923,
+  "eval_points": 201
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 115,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 54,
+  "pairs_with_crossing": 7,
+  "crossings": 7,
+  "kinds": {
+   "x": 7
+  },
+  "finder_stats": {
+   "pairs": 54,
+   "intervals": 326,
+   "zeros": 7,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 6.845292575776274e-14,
+   "dec_evals": 0
+  },
+  "unresolved": [],
+  "sec": 0.04607510566711426
+ },
+ "root_stats": {
+  "pinv_over": 21297,
+  "pinv_over_maxrel": 2.1734373725862687e-16,
+  "root_bracket_7e-15": 7
+ },
+ "sec_oracle": 0.2917799949645996,
+ "sec_total": 1.3388662338256836,
+ "finished_utc": "2026-11-28T03:07:18Z"
+}

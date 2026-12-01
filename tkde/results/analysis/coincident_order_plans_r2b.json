@@ -1,0 +1,98 @@
+{
+ "nist_CO2/CH4_298": {
+  "pairs": 21,
+  "zend_max": 0.140349,
+  "builds": 648,
+  "builds_overlapping": 504,
+  "slab_pair_checks": 0,
+  "reversals": 0,
+  "label_relevant": 0,
+  "cut_reversals": 0,
+  "examples": [],
+  "global": {
+   "slab_pair_checks": 0,
+   "reversals": 0,
+   "cut_reversals": 0
+  }
+ },
+ "nist_CO2/N2_298": {
+  "pairs": 11,
+  "zend_max": 0.140349,
+  "builds": 648,
+  "builds_overlapping": 504,
+  "slab_pair_checks": 0,
+  "reversals": 0,
+  "label_relevant": 0,
+  "cut_reversals": 0,
+  "examples": [],
+  "global": {
+   "slab_pair_checks": 0,
+   "reversals": 0,
+   "cut_reversals": 0
+  }
+ },
+ "nist_CO2/CH4_273": {
+  "pairs": 1,
+  "zend_max": 0.00427691,
+  "builds": 648,
+  "builds_overlapping": 90,
+  "slab_pair_checks": 0,
+  "reversals": 0,
+  "label_relevant": 0,
+  "cut_reversals": 0,
+  "examples": [],
+  "global": {
+   "slab_pair_checks": 0,
+   "reversals": 0,
+   "cut_reversals": 0
+  }
+ },
+ "nistm_CH4/N2_298": {
+  "pairs": 21,
+  "zend_max": 0.140349,
+  "builds": 648,
+  "builds_overlapping": 504,
+  "slab_pair_checks": 0,
+  "reversals": 0,
+  "label_relevant": 0,
+  "cut_reversals": 0,
+  "examples": [],
+  "global": {
+   "slab_pair_checks": 0,
+   "reversals": 0,
+   "cut_reversals": 0
+  }
+ },
+ "nist_CO2/H2_298": {
+  "pairs": 15,
+  "zend_max": 0.140349,
+  "builds": 648,
+  "builds_overlapping": 504,
+  "slab_pair_checks": 0,
+  "reversals": 0,
+  "label_relevant": 0,
+  "cut_reversals": 0,
+  "examples": [],
+  "global": {
+   "slab_pair_checks": 0,
+   "reversals": 0,
+   "cut_reversals": 0
+  }
+ },
+ "nistm_CH4/H2_298": {
+  "pairs": 6,
+  "zend_max": 0.140349,
+  "builds": 648,
+  "builds_overlapping": 504,
+  "slab_pair_checks": 1098,
+  "reversals": 0,
+  "label_relevant": 0,
+  "cut_reversals": 0,
+  "examples": [],
+  "global": {
+   "slab_pair_checks": 7,
+   "reversals": 0,
+   "cut_reversals": 0
+  }
+ }
+}

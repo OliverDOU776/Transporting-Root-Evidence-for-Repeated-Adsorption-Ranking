@@ -1,0 +1,115 @@
+{
+ "src": "nist",
+ "fam": "CO2/CH4",
+ "T": 298,
+ "window": "w0.2_h0.2_c7",
+ "win": [
+  0.48324274227950254,
+  1.9238240081940563,
+  0.5253027577026623,
+  0.7213027577026623
+ ],
+ "k": 1,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.2538487451592196,
+   0.2293939971202829
+  ],
+  [
+   0.34856432264600207,
+   0.13467841963350044
+  ],
+  [
+   1.387659562444962,
+   0.5361644457490944
+  ],
+  [
+   1.010590056838927,
+   0.9132339513551293
+  ]
+ ],
+ "areaQ": 0.3398223761207269,
+ "n_answers": 1,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    102
+   ],
+   "area": 0.3398223761207265,
+   "area_rel": 0.9999999999999989,
+   "feed": [
+    1.1489245063055769,
+    0.7407842377898892
+   ],
+   "feed_trap_area": 0.0007759719643332981
+  }
+ ],
+ "area_sum_rel_err": -3.1037151980221478e-15,
+ "stats": {
+  "boxes": 1524,
+  "leaves": 1159,
+  "split_cmax": 365,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 7057,
+  "traps": 19555,
+  "max_lines_leaf": 22,
+  "max_cpp_leaf": 40,
+  "consist_checked": 5254,
+  "consist_viol": 0,
+  "area_sum": 0.33982237612072586,
+  "eval_points": 12311
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 2278,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 1434,
+  "pairs_with_crossing": 263,
+  "crossings": 279,
+  "kinds": {
+   "x": 279
+  },
+  "finder_stats": {
+   "pairs": 1434,
+   "intervals": 34518,
+   "zeros": 279,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 9.92607231458089e-14,
+   "dec_evals": 70,
+   "dec_refined": 5
+  },
+  "unresolved": [],
+  "sec": 0.563446044921875
+ },
+ "root_stats": {
+  "pinv_over": 95169,
+  "pinv_over_maxrel": 2.1137496373799188e-16,
+  "root_bracket_7e-15": 13
+ },
+ "sec_oracle": 5.596192836761475,
+ "sec_total": 9.05985713005066,
+ "finished_utc": "2026-11-28T03:07:40Z"
+}

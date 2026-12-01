@@ -1,0 +1,26 @@
+{
+ "src": "cdftd",
+ "fam": "CH4/N2",
+ "T": 298.15,
+ "window": "w0.2_h0.6_c7",
+ "k": 50,
+ "mode": "tight",
+ "intractable": true,
+ "reason": "oracle exceeded 1200 s of CPU time",
+ "stats": {
+  "boxes": 206148,
+  "leaves": 117934,
+  "split_cmax": 88214,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 158928,
+  "traps": 203432,
+  "max_lines_leaf": 7,
+  "max_cpp_leaf": 40,
+  "consist_checked": 15831,
+  "consist_viol": 0,
+  "area_sum": 0.004702892035352171,
+  "eval_points": 62496
+ },
+ "finished_utc": "2026-11-28T06:00:01Z"
+}

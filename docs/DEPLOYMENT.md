@@ -21,6 +21,6 @@ To preview locally:
 python -m http.server 8000 --directory docs
 ```
 
-Then open http://localhost:8000. The page uses local MP4 files, poster images
-and optional WebVTT captions. Playback performs no new scientific computation.
-Video regeneration is documented in `media/README.md`.
+Then open http://localhost:8000. The page uses static images and PDFs. The
+earlier manuscript's explorer (`explorer/`) and videos (`media/`) remain; video
+regeneration is documented in `media/README.md`.

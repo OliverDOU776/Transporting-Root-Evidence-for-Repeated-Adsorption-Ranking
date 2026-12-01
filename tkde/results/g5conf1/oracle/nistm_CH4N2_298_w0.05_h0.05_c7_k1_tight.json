@@ -1,0 +1,126 @@
+{
+ "src": "nistm",
+ "fam": "CH4/N2",
+ "T": 298,
+ "window": "w0.05_h0.05_c7",
+ "win": [
+  0.3656339942899508,
+  0.5164717445249373,
+  0.9306556807729135,
+  0.9796556807729135
+ ],
+ "k": 1,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.3402793538696337,
+   0.025354640420317074
+  ],
+  [
+   0.35819541958984136,
+   0.007438574700109467
+  ],
+  [
+   0.5059644784825517,
+   0.010507266042385567
+  ],
+  [
+   0.48065736300082973,
+   0.035814381524107514
+  ]
+ ],
+ "areaQ": 0.0032598437052491058,
+ "n_answers": 2,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    109
+   ],
+   "area": 0.0030754730597797038,
+   "area_rel": 0.9434418757032669,
+   "feed": [
+    0.4772719194594909,
+    0.03471972481701231
+   ],
+   "feed_trap_area": 1.3929225746321472e-05
+  },
+  {
+   "ans": [
+    162
+   ],
+   "area": 0.00018437064546940695,
+   "area_rel": 0.05655812429673465,
+   "feed": [
+    0.34986875581865307,
+    0.025760139129508364
+   ],
+   "feed_trap_area": 2.332072979862815e-06
+  }
+ ],
+ "area_sum_rel_err": 1.8625224749708852e-15,
+ "stats": {
+  "boxes": 2424,
+  "leaves": 1834,
+  "split_cmax": 590,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 2860,
+  "traps": 3263,
+  "max_lines_leaf": 9,
+  "max_cpp_leaf": 40,
+  "consist_checked": 352,
+  "consist_viol": 0,
+  "area_sum": 0.003259843705249112,
+  "eval_points": 3212
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 2493,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 1172,
+  "pairs_with_crossing": 93,
+  "crossings": 94,
+  "kinds": {
+   "x": 94
+  },
+  "finder_stats": {
+   "pairs": 1172,
+   "intervals": 4819,
+   "zeros": 94,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 8.505153857011105e-14,
+   "dec_evals": 56,
+   "dec_refined": 4
+  },
+  "unresolved": [],
+  "sec": 0.34057188034057617
+ },
+ "root_stats": {
+  "pinv_over": 53906,
+  "pinv_over_maxrel": 2.215337677795778e-16
+ },
+ "sec_oracle": 2.7982006072998047,
+ "sec_total": 4.41919469833374,
+ "finished_utc": "2026-11-28T03:07:21Z"
+}

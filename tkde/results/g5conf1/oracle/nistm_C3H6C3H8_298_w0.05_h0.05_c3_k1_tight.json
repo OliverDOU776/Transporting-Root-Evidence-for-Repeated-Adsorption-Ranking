@@ -1,0 +1,108 @@
+{
+ "src": "nistm",
+ "fam": "C3H6/C3H8",
+ "T": 298,
+ "window": "w0.05_h0.05_c3",
+ "win": [
+  0.5598876813735195,
+  0.7908623707118783,
+  0.48159996676169586,
+  0.5305999667616959
+ ],
+ "k": 1,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.26964188873976996,
+   0.2902457926337495
+  ],
+  [
+   0.2970763851270724,
+   0.2628112962464471
+  ],
+  [
+   0.4196315476127986,
+   0.3712308230990797
+  ],
+  [
+   0.38087929144791655,
+   0.40998307926396166
+  ]
+ ],
+ "areaQ": 0.007643732304527813,
+ "n_answers": 1,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    24
+   ],
+   "area": 0.007643732304527808,
+   "area_rel": 0.9999999999999993,
+   "feed": [
+    0.408204738563805,
+    0.3655881468393526
+   ],
+   "feed_trap_area": 0.00015845640079069888
+  }
+ ],
+ "area_sum_rel_err": -6.808415340301358e-16,
+ "stats": {
+  "boxes": 64,
+  "leaves": 64,
+  "split_cmax": 0,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 73,
+  "traps": 75,
+  "max_lines_leaf": 1,
+  "max_cpp_leaf": 2,
+  "consist_checked": 2,
+  "consist_viol": 0,
+  "area_sum": 0.007643732304527808,
+  "eval_points": 75
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 73,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 1,
+  "pairs_with_crossing": 0,
+  "crossings": 0,
+  "kinds": {},
+  "finder_stats": {
+   "pairs": 1,
+   "intervals": 3,
+   "zeros": 0,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 0.0,
+   "dec_evals": 0
+  },
+  "unresolved": [],
+  "sec": 0.001941680908203125
+ },
+ "root_stats": {},
+ "sec_oracle": 0.04971051216125488,
+ "sec_total": 0.1374950408935547,
+ "finished_utc": "2026-11-28T03:07:17Z"
+}

@@ -1,0 +1,13 @@
+FAIL {"Gc": 8, "c": 7, "n": 0, "K": 2, "window": 0, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 8, "c": 7, "n": 0, "K": 2, "window": 1, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 8, "c": 7, "n": 0, "K": 2, "window": 2, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 8, "c": 7, "n": 0, "K": 3, "window": 0, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 8, "c": 7, "n": 0, "K": 3, "window": 1, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 8, "c": 7, "n": 0, "K": 3, "window": 2, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 16, "c": 14, "n": 0, "K": 2, "window": 0, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 16, "c": 14, "n": 0, "K": 2, "window": 1, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 16, "c": 14, "n": 0, "K": 2, "window": 2, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 16, "c": 14, "n": 0, "K": 3, "window": 0, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 16, "c": 14, "n": 0, "K": 3, "window": 1, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+FAIL {"Gc": 16, "c": 14, "n": 0, "K": 3, "window": 2, "k": 2, "cap": 1.0, "zc": 1.0, "cap_on_boundary": 1, "labels": [], "truth": ["(0, 1)"], "missing": ["(0, 1)"], "witness_fail": 0}
+TOTAL {"cases": 168, "failing": 12, "missing": 12, "witness_fail": 0, "cap_on_boundary": 4}

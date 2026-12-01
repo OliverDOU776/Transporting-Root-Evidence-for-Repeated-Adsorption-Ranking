@@ -1,0 +1,93 @@
+{
+ "libs": {
+  "old": {
+   "path": "code/collapse_cpp/libcindex_v7j.so",
+   "sha256": "44a1f2a4534bd5fc97136cee5335be47d2ed10ac726abfc2e09d946bb0178a57"
+  },
+  "new": {
+   "path": "code/collapse_cpp/libcindex_v7k.so",
+   "sha256": "4a8fdff5fa6a96f4d243325b3ba88c599a1ea9ab4196c1f4be3027e497d52c33"
+  }
+ },
+ "pools": {
+  "nist_CO2/CH4_298": {
+   "identical": true,
+   "events": 2370,
+   "caps": 237,
+   "caps_on_boundary": 0
+  },
+  "nist_CO2/N2_298": {
+   "identical": true,
+   "events": 2618,
+   "caps": 255,
+   "caps_on_boundary": 0
+  },
+  "nist_CO2/CH4_273": {
+   "identical": true,
+   "events": 1851,
+   "caps": 238,
+   "caps_on_boundary": 0
+  },
+  "nistm_CH4/N2_298": {
+   "identical": true,
+   "events": 1734,
+   "caps": 156,
+   "caps_on_boundary": 0
+  },
+  "nistm_CH4/N2_273": {
+   "identical": true,
+   "events": 849,
+   "caps": 72,
+   "caps_on_boundary": 0
+  },
+  "nistm_C2H6/C2H4_298": {
+   "identical": true,
+   "events": 277,
+   "caps": 47,
+   "caps_on_boundary": 0
+  },
+  "nistm_C3H6/C3H8_298": {
+   "identical": true,
+   "events": 175,
+   "caps": 36,
+   "caps_on_boundary": 0
+  },
+  "cdftd_CH4/N2_298.15": {
+   "identical": true,
+   "events": 3011,
+   "caps": 614,
+   "caps_on_boundary": 0
+  },
+  "cdft_CH4/N2_298.15": {
+   "identical": true,
+   "events": 2881,
+   "caps": 597,
+   "caps_on_boundary": 0
+  },
+  "nist_CO2/H2_298": {
+   "identical": true,
+   "events": 848,
+   "caps": 78,
+   "caps_on_boundary": 0
+  },
+  "nistm_CH4/H2_298": {
+   "identical": true,
+   "events": 555,
+   "caps": 63,
+   "caps_on_boundary": 0
+  },
+  "nistm_N2/O2_298": {
+   "identical": true,
+   "events": 152,
+   "caps": 33,
+   "caps_on_boundary": 0
+  },
+  "nistm_C3H8/CH4_298": {
+   "identical": true,
+   "events": 207,
+   "caps": 31,
+   "caps_on_boundary": 0
+  }
+ },
+ "all_identical": true
+}

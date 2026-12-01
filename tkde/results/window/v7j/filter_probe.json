@@ -1,0 +1,249 @@
+{
+ "nist_CO2CH4_298": {
+  "diag": {
+   "build_min": 3.098839531012345,
+   "events": 2370,
+   "refined": 47538,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 2.8846517119104e-15,
+   "n": 290419,
+   "dd_vs_binary128": 8.01957228842845e-30
+  },
+  "v7j": {
+   "build_min": 0.2683896040543914,
+   "events": 2370,
+   "refined": 47538,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nist_CO2N2_298": {
+  "diag": {
+   "build_min": 2.5988198729464784,
+   "events": 2618,
+   "refined": 38820,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 4.834312644478884e-15,
+   "n": 278473,
+   "dd_vs_binary128": 8.071187210938028e-30
+  },
+  "v7j": {
+   "build_min": 0.2382022489910014,
+   "events": 2618,
+   "refined": 38820,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nist_CO2CH4_273": {
+  "diag": {
+   "build_min": 2.270229789952282,
+   "events": 1851,
+   "refined": 34066,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 1.942890293094024e-15,
+   "n": 244328,
+   "dd_vs_binary128": 6.715332530089414e-30
+  },
+  "v7j": {
+   "build_min": 0.19263294397387654,
+   "events": 1851,
+   "refined": 34066,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nistm_CH4N2_298": {
+  "diag": {
+   "build_min": 1.8268556169932708,
+   "events": 1734,
+   "refined": 26682,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 2.2130734744774117e-15,
+   "n": 215109,
+   "dd_vs_binary128": 9.547219920316406e-30
+  },
+  "v7j": {
+   "build_min": 0.15303757402580231,
+   "events": 1734,
+   "refined": 26682,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nistm_CH4N2_273": {
+  "diag": {
+   "build_min": 0.8846451410208829,
+   "events": 849,
+   "refined": 9972,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 1.8318679906315083e-15,
+   "n": 124988,
+   "dd_vs_binary128": 4.337194234760055e-31
+  },
+  "v7j": {
+   "build_min": 0.062325287028215826,
+   "events": 849,
+   "refined": 9972,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nistm_C2H6C2H4_298": {
+  "diag": {
+   "build_min": 0.5492599559947848,
+   "events": 277,
+   "refined": 2847,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 3.219646771412954e-15,
+   "n": 85521,
+   "dd_vs_binary128": 1.5476773033095827e-30
+  },
+  "v7j": {
+   "build_min": 0.02245550596853718,
+   "events": 277,
+   "refined": 2847,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nistm_C3H6C3H8_298": {
+  "diag": {
+   "build_min": 0.38187169400043786,
+   "events": 175,
+   "refined": 1668,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 2.886579864025407e-15,
+   "n": 59748,
+   "dd_vs_binary128": 1.2218099567192624e-30
+  },
+  "v7j": {
+   "build_min": 0.014877719979267567,
+   "events": 175,
+   "refined": 1668,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "cdftd_CH4N2_298.15": {
+  "diag": {
+   "build_min": 14.095061887986958,
+   "events": 3011,
+   "refined": 274668,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 1.2590560089825887e-14,
+   "n": 1255976,
+   "dd_vs_binary128": 2.0832747230581798e-26
+  },
+  "v7j": {
+   "build_min": 1.228288442012854,
+   "events": 3011,
+   "refined": 274668,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "cdft_CH4N2_298.15": {
+  "diag": {
+   "build_min": 12.900298975990154,
+   "events": 2881,
+   "refined": 247037,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 1.5654144647214707e-14,
+   "n": 1138729,
+   "dd_vs_binary128": 2.1905830714019656e-26
+  },
+  "v7j": {
+   "build_min": 1.1383945149718784,
+   "events": 2881,
+   "refined": 247037,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nist_CO2H2_298": {
+  "diag": {
+   "build_min": 0.8204969340004027,
+   "events": 848,
+   "refined": 7855,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 1.9436498063620032e-14,
+   "n": 121621,
+   "dd_vs_binary128": 3.685555838076634e-30
+  },
+  "v7j": {
+   "build_min": 0.05168562399921939,
+   "events": 848,
+   "refined": 7855,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nistm_CH4H2_298": {
+  "diag": {
+   "build_min": 0.6532880869926885,
+   "events": 555,
+   "refined": 6954,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 2.7952985114316e-15,
+   "n": 113657,
+   "dd_vs_binary128": 8.031127868094774e-31
+  },
+  "v7j": {
+   "build_min": 0.03444707696326077,
+   "events": 555,
+   "refined": 6954,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nistm_N2O2_298": {
+  "diag": {
+   "build_min": 0.25779925601091236,
+   "events": 152,
+   "refined": 1386,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 3.5388358909926865e-15,
+   "n": 44898,
+   "dd_vs_binary128": 4.22934215787437e-31
+  },
+  "v7j": {
+   "build_min": 0.011042681988328695,
+   "events": 152,
+   "refined": 1386,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ },
+ "nistm_C3H8CH4_298": {
+  "diag": {
+   "build_min": 0.26793645502766594,
+   "events": 207,
+   "refined": 2028,
+   "unresolved": 0,
+   "near_tangent": 0,
+   "maxerr": 2.6645352591003757e-15,
+   "n": 44655,
+   "dd_vs_binary128": 8.628166150854817e-31
+  },
+  "v7j": {
+   "build_min": 0.01272914803121239,
+   "events": 207,
+   "refined": 2028,
+   "unresolved": 0,
+   "near_tangent": 0
+  }
+ }
+}

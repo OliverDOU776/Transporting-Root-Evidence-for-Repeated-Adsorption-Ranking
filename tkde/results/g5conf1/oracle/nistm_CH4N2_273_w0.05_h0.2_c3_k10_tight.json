@@ -1,0 +1,161 @@
+{
+ "src": "nistm",
+ "fam": "CH4/N2",
+ "T": 273,
+ "window": "w0.05_h0.2_c3",
+ "win": [
+  2.12142091147829,
+  2.9965866854109087,
+  0.0539464276303376,
+  0.24994642763033761
+ ],
+ "k": 10,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.11444307967454839,
+   2.0069778318037415
+  ],
+  [
+   0.5302415783242932,
+   1.5911793331539967
+  ],
+  [
+   0.7489861371030909,
+   2.2476005483078176
+  ],
+  [
+   0.1616551467625528,
+   2.834931538648356
+  ]
+ ],
+ "areaQ": 0.4389522977934066,
+ "n_answers": 3,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    "UNDERFILL",
+    0,
+    9,
+    12,
+    40,
+    47,
+    48,
+    55,
+    58,
+    67
+   ],
+   "area": 0.3073134359389584,
+   "area_rel": 0.7001066801194781,
+   "feed": [
+    0.3377455820728977,
+    2.594164625739402
+   ],
+   "feed_trap_area": 0.00909958623040063
+  },
+  {
+   "ans": [
+    "UNDERFILL",
+    0,
+    9,
+    12,
+    47,
+    48,
+    55,
+    58,
+    67
+   ],
+   "area": 0.08065179434219442,
+   "area_rel": 0.1837370364561875,
+   "feed": [
+    0.5532409823471017,
+    2.3786692254651984
+   ],
+   "feed_trap_area": 0.009099586230400653
+  },
+  {
+   "ans": [
+    0,
+    9,
+    12,
+    40,
+    47,
+    48,
+    55,
+    58,
+    62,
+    67
+   ],
+   "area": 0.05098706751225398,
+   "area_rel": 0.11615628342433487,
+   "feed": [
+    0.15639944889139845,
+    2.2062574872922864
+   ],
+   "feed_trap_area": 0.005909104152965985
+  }
+ ],
+ "area_sum_rel_err": 3.793884996864799e-16,
+ "stats": {
+  "boxes": 64,
+  "leaves": 64,
+  "split_cmax": 0,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 81,
+  "traps": 97,
+  "max_lines_leaf": 1,
+  "max_cpp_leaf": 1,
+  "consist_checked": 16,
+  "consist_viol": 0,
+  "area_sum": 0.4389522977934068,
+  "eval_points": 97
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 81,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 0,
+  "pairs_with_crossing": 0,
+  "crossings": 0,
+  "kinds": {},
+  "finder_stats": {
+   "pairs": 0,
+   "intervals": 0,
+   "zeros": 0,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 0.0,
+   "dec_evals": 0
+  },
+  "unresolved": [],
+  "sec": 0.0
+ },
+ "root_stats": {
+  "pinv_over": 811,
+  "pinv_over_maxrel": 1.5375566178952177e-16
+ },
+ "sec_oracle": 0.04280233383178711,
+ "sec_total": 0.09201192855834961,
+ "finished_utc": "2026-11-28T03:07:50Z"
+}

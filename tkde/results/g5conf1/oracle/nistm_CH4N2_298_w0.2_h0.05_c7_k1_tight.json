@@ -1,0 +1,114 @@
+{
+ "src": "nistm",
+ "fam": "CH4/N2",
+ "T": 298,
+ "window": "w0.2_h0.05_c7",
+ "win": [
+  0.022627616566163383,
+  0.09008216407524747,
+  0.9120935117531845,
+  0.9610935117531846
+ ],
+ "k": 1,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.020638502256436497,
+   0.0019891143097268884
+  ],
+  [
+   0.021747255468178503,
+   0.0008803610979848816
+  ],
+  [
+   0.08657738341740616,
+   0.003504780657841314
+  ],
+  [
+   0.08216335737771903,
+   0.007918806697528443
+  ]
+ ],
+ "areaQ": 0.00018626828769885528,
+ "n_answers": 1,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    162
+   ],
+   "area": 0.00018626828769885233,
+   "area_rel": 0.9999999999999841,
+   "feed": [
+    0.08085962664979524,
+    0.007774554464128402
+   ],
+   "feed_trap_area": 3.246135422405724e-08
+  }
+ ],
+ "area_sum_rel_err": -5.675131989629941e-15,
+ "stats": {
+  "boxes": 42996,
+  "leaves": 32263,
+  "split_cmax": 10733,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 45221,
+  "traps": 46991,
+  "max_lines_leaf": 7,
+  "max_cpp_leaf": 40,
+  "consist_checked": 1687,
+  "consist_viol": 0,
+  "area_sum": 0.00018626828769885423,
+  "eval_points": 46908
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 4000,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 1174,
+  "pairs_with_crossing": 282,
+  "crossings": 296,
+  "kinds": {
+   "x": 296
+  },
+  "finder_stats": {
+   "pairs": 1174,
+   "intervals": 22536,
+   "zeros": 296,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 9.01112400138802e-14,
+   "dec_evals": 157,
+   "dec_refined": 11
+  },
+  "unresolved": [],
+  "sec": 0.766726016998291
+ },
+ "root_stats": {
+  "pinv_over": 880488,
+  "pinv_over_maxrel": 2.149150255985923e-16
+ },
+ "sec_oracle": 57.00752568244934,
+ "sec_total": 60.250646114349365,
+ "finished_utc": "2026-11-28T03:08:24Z"
+}

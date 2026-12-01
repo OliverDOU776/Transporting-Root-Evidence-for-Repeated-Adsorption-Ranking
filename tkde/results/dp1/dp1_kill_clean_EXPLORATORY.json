@@ -1,0 +1,175 @@
+{
+  "source": "Landolt_antoine_V20.tsv",
+  "sha256": "b2933c604d56da07eb583a4de7c1bb1a9b9aa4896f2c294409e3ba559c97a0e8",
+  "chemicals": "1.5.2",
+  "rows": 6346,
+  "clean_filter": true,
+  "valid_compounds": 5804,
+  "eligible_pairs": 8272348,
+  "all_pairs": 16840306,
+  "window": {
+    "peak_coverage": 0.24115,
+    "P_bar": [
+      0.016982436524617447,
+      1.698243652461744
+    ]
+  },
+  "supported_per_cell": {
+    "median": 37011.5,
+    "min": 882,
+    "max": 51384
+  },
+  "variants": {
+    "DP-max": {
+      "k": {
+        "1": {
+          "G1": {
+            "residue_median": 8.0,
+            "residue_p90": 18.0,
+            "residue_distinct": 68,
+            "residue_distinct_frac": 0.00068,
+            "pass_": false
+          },
+          "G3": {
+            "visits_exhaustive": 8194993,
+            "visits_seedfree_ends": 2929,
+            "visits_dc4x2": 1185,
+            "ratio": 0.40457494025264595,
+            "pass_": true
+          }
+        },
+        "10": {
+          "G1": {
+            "residue_median": 28.0,
+            "residue_p90": 51.0,
+            "residue_distinct": 187,
+            "residue_distinct_frac": 0.00187,
+            "pass_": false
+          },
+          "G3": {
+            "visits_exhaustive": 8194993,
+            "visits_seedfree_ends": 12767,
+            "visits_dc4x2": 6641,
+            "ratio": 0.5201691861831284,
+            "pass_": false
+          }
+        },
+        "50": {
+          "G1": {
+            "residue_median": 104.0,
+            "residue_p90": 217.5,
+            "residue_distinct": 790,
+            "residue_distinct_frac": 0.0079,
+            "pass_": false
+          },
+          "G3": {
+            "visits_exhaustive": 8194993,
+            "visits_seedfree_ends": 40070,
+            "visits_dc4x2": 22273,
+            "ratio": 0.5558522585475418,
+            "pass_": false
+          }
+        }
+      },
+      "G2": {
+        "static": {
+          "ratio_at_midpoint": {
+            "top10_median": 0.5,
+            "top1_mean": 0.078125
+          },
+          "stale_centre_cell": {
+            "top10_median": 0.4,
+            "top1_mean": 0.1875
+          },
+          "g_cap_desc": {
+            "top10_median": 0.0
+          },
+          "g_cap_asc": {
+            "top10_median": 0.0
+          }
+        },
+        "best_top10_median": 0.5,
+        "pass_": true
+      },
+      "top1_edge_distance_median": 0.08191271775287445,
+      "top1_within_1pct_of_edge": 0.0859375,
+      "top1_distinct": 27
+    },
+    "DP-target": {
+      "k": {
+        "1": {
+          "G1": {
+            "residue_median": 0.0,
+            "residue_p90": 0.0,
+            "residue_distinct": 0,
+            "residue_distinct_frac": 0.0,
+            "pass_": true
+          },
+          "G3": {
+            "visits_exhaustive": 8194993,
+            "visits_seedfree_ends": 3732138,
+            "visits_dc4x2": 3321322,
+            "ratio": 0.8899247562657115,
+            "pass_": false
+          }
+        },
+        "10": {
+          "G1": {
+            "residue_median": 0.0,
+            "residue_p90": 0.0,
+            "residue_distinct": 0,
+            "residue_distinct_frac": 0.0,
+            "pass_": true
+          },
+          "G3": {
+            "visits_exhaustive": 8194993,
+            "visits_seedfree_ends": 3733613,
+            "visits_dc4x2": 3323278,
+            "ratio": 0.8900970721925384,
+            "pass_": false
+          }
+        },
+        "50": {
+          "G1": {
+            "residue_median": 0.0,
+            "residue_p90": 0.0,
+            "residue_distinct": 0,
+            "residue_distinct_frac": 0.0,
+            "pass_": true
+          },
+          "G3": {
+            "visits_exhaustive": 8194993,
+            "visits_seedfree_ends": 3740469,
+            "visits_dc4x2": 3332671,
+            "ratio": 0.890976773233517,
+            "pass_": false
+          }
+        }
+      },
+      "G2": {
+        "static": {
+          "ratio_at_midpoint": {
+            "top10_median": 0.3,
+            "top1_mean": 0.9375
+          },
+          "stale_centre_cell": {
+            "top10_median": 0.3,
+            "top1_mean": 0.9375
+          },
+          "g_cap_desc": {
+            "top10_median": 0.0
+          },
+          "g_cap_asc": {
+            "top10_median": 0.0
+          }
+        },
+        "best_top10_median": 0.3,
+        "pass_": true
+      },
+      "top1_edge_distance_median": 0.25531464905528434,
+      "top1_within_1pct_of_edge": 0.0,
+      "top1_distinct": 2
+    }
+  },
+  "seconds": 50.8
+}

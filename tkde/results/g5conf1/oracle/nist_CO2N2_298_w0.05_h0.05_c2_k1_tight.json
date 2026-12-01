@@ -1,0 +1,115 @@
+{
+ "src": "nist",
+ "fam": "CO2/N2",
+ "T": 298,
+ "window": "w0.05_h0.05_c2",
+ "win": [
+  0.1597521481897411,
+  0.22565590715214726,
+  0.8771201757534737,
+  0.9261201757534737
+ ],
+ "k": 1,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.14012183229718067,
+   0.019630315892560413
+  ],
+  [
+   0.147949687558478,
+   0.011802460631263095
+  ],
+  [
+   0.20898448839155617,
+   0.016671418760591094
+  ],
+  [
+   0.19792734894110095,
+   0.027728558211046316
+  ]
+ ],
+ "areaQ": 0.0006222960697448275,
+ "n_answers": 1,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    255
+   ],
+   "area": 0.0006222960697448308,
+   "area_rel": 1.0000000000000053,
+   "feed": [
+    0.19874939782803547,
+    0.0256887275652502
+   ],
+   "feed_trap_area": 8.325635955034875e-07
+  }
+ ],
+ "area_sum_rel_err": 5.052556898675636e-15,
+ "stats": {
+  "boxes": 5820,
+  "leaves": 4381,
+  "split_cmax": 1439,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 7828,
+  "traps": 9434,
+  "max_lines_leaf": 4,
+  "max_cpp_leaf": 40,
+  "consist_checked": 1424,
+  "consist_viol": 0,
+  "area_sum": 0.0006222960697448306,
+  "eval_points": 9252
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 4000,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 1043,
+  "pairs_with_crossing": 65,
+  "crossings": 65,
+  "kinds": {
+   "x": 65
+  },
+  "finder_stats": {
+   "pairs": 1043,
+   "intervals": 5378,
+   "zeros": 65,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 8.356918764385153e-14,
+   "dec_evals": 69,
+   "dec_refined": 5
+  },
+  "unresolved": [],
+  "sec": 0.4393622875213623
+ },
+ "root_stats": {
+  "pinv_over": 153403,
+  "pinv_over_maxrel": 1.8687475390196907e-16,
+  "root_bracket_7e-15": 5
+ },
+ "sec_oracle": 7.41196608543396,
+ "sec_total": 9.712296962738037,
+ "finished_utc": "2026-11-28T03:07:26Z"
+}

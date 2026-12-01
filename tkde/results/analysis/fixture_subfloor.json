@@ -1,0 +1,52 @@
+{
+ "eps": 2.449489742783178e-06,
+ "B_feed_share": 1.4999999999999999e-12,
+ "B_ly_share": 1.3035217791691705e-12,
+ "piece_feed_share": 7.499999999999999e-13,
+ "split": {
+  "labels": {
+   "A": {
+    "feed_share": 0.5,
+    "ly_share": 0.6713910912621056
+   },
+   "C": {
+    "feed_share": 0.4999999999985,
+    "ly_share": 0.3286089087365908
+   }
+  },
+  "D_ly": 1.303521778873762e-12,
+  "gap": -1.1102230246251565e-16,
+  "dropped": 4,
+  "tiny": 0,
+  "below": 0,
+  "beyond": 0,
+  "ambiguous": 0.0,
+  "events": 5,
+  "unresolved": 0
+ },
+ "noE": {
+  "labels": {
+   "A": {
+    "feed_share": 0.5,
+    "ly_share": 0.6713910912621056
+   },
+   "B": {
+    "feed_share": 1.499999999769885e-12,
+    "ly_share": 1.3035217789328436e-12
+   },
+   "C": {
+    "feed_share": 0.4999999999985,
+    "ly_share": 0.3286089087365908
+   }
+  },
+  "D_ly": 0.0,
+  "gap": 0.0,
+  "dropped": 2,
+  "tiny": 0,
+  "below": 0,
+  "beyond": 0,
+  "ambiguous": 0.0,
+  "events": 4,
+  "unresolved": 0
+ }
+}

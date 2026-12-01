@@ -1,0 +1,151 @@
+{
+ "src": "nist",
+ "fam": "CO2/CH4",
+ "T": 273,
+ "window": "w0.05_h0.2_c4",
+ "win": [
+  1.9135120104635661,
+  2.702907556866356,
+  0.0668971443275353,
+  0.2628971443275353
+ ],
+ "k": 1,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.1280084891364534,
+   1.7855035213271129
+  ],
+  [
+   0.5030568431873124,
+   1.4104551672762538
+  ],
+  [
+   0.7105866780814802,
+   1.9923208787848756
+  ],
+  [
+   0.18081679693567443,
+   2.5220907599306814
+  ]
+ ],
+ "areaQ": 0.35712974258413954,
+ "n_answers": 4,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    67
+   ],
+   "area": 0.223911511719508,
+   "area_rel": 0.626975255825282,
+   "feed": [
+    0.6005215043336849,
+    2.0440481639930623
+   ],
+   "feed_trap_area": 0.006841291924968211
+  },
+  {
+   "ans": [
+    0
+   ],
+   "area": 0.10564611445115317,
+   "area_rel": 0.2958199831991395,
+   "feed": [
+    0.2093101372232792,
+    2.4352595311034677
+   ],
+   "feed_trap_area": 0.007403385070362794
+  },
+  {
+   "ans": [
+    68
+   ],
+   "area": 0.02258642010095639,
+   "area_rel": 0.06324429866166928,
+   "feed": [
+    0.30878523055803303,
+    1.6460268421670208
+   ],
+   "feed_trap_area": 0.001319374705488956
+  },
+  {
+   "ans": [
+    86
+   ],
+   "area": 0.004985696312521838,
+   "area_rel": 0.013960462313908819,
+   "feed": [
+    0.6849607095339793,
+    1.9596089587927679
+   ],
+   "feed_trap_area": 0.0023513474333884
+  }
+ ],
+ "area_sum_rel_err": -4.663107936313602e-16,
+ "stats": {
+  "boxes": 64,
+  "leaves": 64,
+  "split_cmax": 0,
+  "split_lmax": 0,
+  "maxdepth_leaves": 0,
+  "faces": 154,
+  "traps": 321,
+  "max_lines_leaf": 5,
+  "max_cpp_leaf": 11,
+  "consist_checked": 98,
+  "consist_viol": 0,
+  "area_sum": 0.3571297425841394,
+  "eval_points": 252
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 110,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 49,
+  "pairs_with_crossing": 8,
+  "crossings": 8,
+  "kinds": {
+   "x": 8
+  },
+  "finder_stats": {
+   "pairs": 49,
+   "intervals": 918,
+   "zeros": 8,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 1.705179542635716e-14,
+   "dec_evals": 14,
+   "dec_refined": 1
+  },
+  "unresolved": [],
+  "sec": 0.14157438278198242
+ },
+ "root_stats": {
+  "pinv_over": 3650,
+  "pinv_over_maxrel": 2.0179244746897094e-16,
+  "root_bracket_7e-15": 2
+ },
+ "sec_oracle": 0.24235272407531738,
+ "sec_total": 0.4455678462982178,
+ "finished_utc": "2026-11-28T03:07:21Z"
+}

@@ -1,0 +1,411 @@
+== cdft CH4/N2 298.15 N=4616 build=1.151s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 2.1728515625
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 2 max 3 single 0.36 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.03 ms max 0.1 | sweep med 15.8 ms | breakeven Q* med 72.8
+       time-matched ilat (n med 5): P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.01 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.04 P(PW FN) 0.04 | centre P(PW FN) 0.64 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.4e-01 largest single 1.4e-01 | n med 6
+       adapt_tm     P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.4e-01 largest single 1.4e-01
+       support_only P(miss set) 0.33 P(PW FN) 0.33 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 4.3e-01 largest single 4.3e-01
+       areas: closure max |.| 6.9e-14 | answers < 1e-4 of W: 0 of 121
+       E1 windows with >= 1 missed set 0.01 | pooled share of sets missed 0.008 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.04 | area in such faces med 0.00 | answers in such faces 0.05 | G8: ambiguous 0, closure gap max 6.9e-14, point RANGE 0
+       E10 T2: lines R_k med 1 vs all 34 | faces R_k med 2 vs all 127 | ratio med 63.5 p90 931.4 | sweep full (incl. Python pre) med 48.3 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.75 p90 2.50
+       reuse: cumulative break-even q* (seeded order) never (>72) (windows 72 of 72) | B / mean saving 77.4 windows
+ k=10 |A| med 3 max 6 single 0.18 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.10 ms max 0.8 | sweep med 16.9 ms | breakeven Q* med 68.3
+       time-matched ilat (n med 9): P(miss set) 0.03 P(PW FN) 0.00 P(CW FP) 0.01 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.00 P(PW FN) 0.00 | centre P(PW FN) 0.82 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 0.0e+00 largest single 0.0e+00 | n med 10
+       adapt_tm     P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 0.0e+00 largest single 0.0e+00
+       support_only P(miss set) 0.58 P(PW FN) 0.11 P(CW FP) 0.17 | missed sets med 1 share 0.25 | missed area med 1.1e-02 max 4.3e-01 largest single 4.3e-01
+       areas: closure max |.| 6.6e-14 | answers < 1e-4 of W: 3 of 217
+       E1 windows with >= 1 missed set 0.00 | pooled share of sets missed 0.000 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.33 | area in such faces med 0.00 | answers in such faces 0.22 | G8: ambiguous 0, closure gap max 6.6e-14, point RANGE 0
+       E10 T2: lines R_k med 4 vs all 34 | faces R_k med 6 vs all 127 | ratio med 20.0 p90 155.4 | sweep full (incl. Python pre) med 49.8 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.27 p90 1.36
+       reuse: cumulative break-even q* (seeded order) never (>72) (windows 72 of 72) | B / mean saving 72.4 windows
+ k=50 |A| med 12 max 72 single 0.01 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 1.52 ms max 37.4 | sweep med 59.3 ms | breakeven Q* med 19.8
+       time-matched ilat (n med 33): P(miss set) 0.32 P(PW FN) 0.00 P(CW FP) 0.00 | ilat129: P(miss) 0.12 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.44 P(PW FN) 0.00 | centre P(PW FN) 0.99 | elat33 P(miss) 0.35
+       ilat_tm      P(miss set) 0.19 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 7.3e-03 largest single 3.5e-03 | n med 40
+       adapt_tm     P(miss set) 0.22 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.1e-03 largest single 1.1e-03
+       support_only P(miss set) 0.99 P(PW FN) 0.96 P(CW FP) 0.88 | missed sets med 11 share 0.89 | missed area med 7.8e-01 max 9.8e-01 largest single 5.0e-01
+       areas: closure max |.| 3.4e-12 | answers < 1e-4 of W: 44 of 1382
+       E1 windows with >= 1 missed set 0.19 | pooled share of sets missed 0.014 | E1b missed area: median 0.0e+00, p90 4.1e-05
+       cutoff-driven (fixed support): windows with a multi-label face 0.99 | area in such faces med 0.95 | answers in such faces 0.79 | G8: ambiguous 0, closure gap max 6.9e-14, point RANGE 0
+       E10 T2: lines R_k med 15 vs all 34 | faces R_k med 22 vs all 127 | ratio med 4.6 p90 9.0 | sweep full (incl. Python pre) med 92.4 ms
+       E9 cost to completeness: windows complete by n 257 71/72 | smallest complete n median 17 | its time / t_op median 0.33 p90 3.98
+       reuse: cumulative break-even q* (seeded order) 16 (windows 72 of 72) | B / mean saving 17.8 windows
+== cdftd CH4/N2 298.15 N=3999 build=1.228s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 2.1728515625
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 2 max 3 single 0.36 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.03 ms max 0.1 | sweep med 13.2 ms | breakeven Q* med 93.4
+       time-matched ilat (n med 5): P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.01 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.04 P(PW FN) 0.04 | centre P(PW FN) 0.64 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.4e-01 largest single 1.4e-01 | n med 6
+       adapt_tm     P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.4e-01 largest single 1.4e-01
+       support_only P(miss set) 0.33 P(PW FN) 0.33 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 4.3e-01 largest single 4.3e-01
+       areas: closure max |.| 8.7e-14 | answers < 1e-4 of W: 0 of 121
+       E1 windows with >= 1 missed set 0.01 | pooled share of sets missed 0.008 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.04 | area in such faces med 0.00 | answers in such faces 0.05 | G8: ambiguous 0, closure gap max 8.7e-14, point RANGE 0
+       E10 T2: lines R_k med 1 vs all 28 | faces R_k med 2 vs all 96 | ratio med 46.2 p90 655.2 | sweep full (incl. Python pre) med 41.1 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.70 p90 1.94
+       reuse: cumulative break-even q* (seeded order) never (>72) (windows 72 of 72) | B / mean saving 102.3 windows
+ k=10 |A| med 4 max 7 single 0.14 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.16 ms max 1.1 | sweep med 14.6 ms | breakeven Q* med 86.2
+       time-matched ilat (n med 9): P(miss set) 0.01 P(PW FN) 0.00 P(CW FP) 0.01 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.00 P(PW FN) 0.00 | centre P(PW FN) 0.86 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 0.0e+00 largest single 0.0e+00 | n med 12
+       adapt_tm     P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 0.0e+00 largest single 0.0e+00
+       support_only P(miss set) 0.68 P(PW FN) 0.40 P(CW FP) 0.17 | missed sets med 1 share 0.45 | missed area med 7.1e-02 max 8.2e-01 largest single 4.7e-01
+       areas: closure max |.| 1.0e-13 | answers < 1e-4 of W: 3 of 249
+       E1 windows with >= 1 missed set 0.00 | pooled share of sets missed 0.000 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.57 | area in such faces med 0.06 | answers in such faces 0.40 | G8: ambiguous 0, closure gap max 9.1e-14, point RANGE 0
+       E10 T2: lines R_k med 6 vs all 28 | faces R_k med 8 vs all 96 | ratio med 13.5 p90 104.0 | sweep full (incl. Python pre) med 42.5 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.20 p90 1.00
+       reuse: cumulative break-even q* (seeded order) never (>72) (windows 72 of 72) | B / mean saving 91.5 windows
+ k=50 |A| med 14 max 90 single 0.01 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 1.77 ms max 36.6 | sweep med 64.8 ms | breakeven Q* med 19.6
+       time-matched ilat (n med 33): P(miss set) 0.50 P(PW FN) 0.04 P(CW FP) 0.00 | ilat129: P(miss) 0.26 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.64 P(PW FN) 0.03 | centre P(PW FN) 0.99 | elat33 P(miss) 0.53
+       ilat_tm      P(miss set) 0.51 P(PW FN) 0.04 P(CW FP) 0.00 | missed sets med 1 share 0.02 | missed area med 2.4e-06 max 4.3e-03 largest single 3.3e-03 | n med 43
+       adapt_tm     P(miss set) 0.42 P(PW FN) 0.03 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.7e-03 largest single 2.6e-03
+       support_only P(miss set) 0.99 P(PW FN) 0.97 P(CW FP) 0.85 | missed sets med 12 share 0.91 | missed area med 7.7e-01 max 9.9e-01 largest single 4.7e-01
+       areas: closure max |.| 6.5e-14 | answers < 1e-4 of W: 82 of 1502
+       E1 windows with >= 1 missed set 0.51 | pooled share of sets missed 0.043 | E1b missed area: median 2.4e-06, p90 3.7e-04
+       cutoff-driven (fixed support): windows with a multi-label face 0.97 | area in such faces med 0.91 | answers in such faces 0.84 | G8: ambiguous 0, closure gap max 6.5e-14, point RANGE 0
+       E10 T2: lines R_k med 14 vs all 28 | faces R_k med 20 vs all 96 | ratio med 3.9 p90 7.2 | sweep full (incl. Python pre) med 93.1 ms
+       E9 cost to completeness: windows complete by n 257 59/72 | smallest complete n median 33 | its time / t_op median 0.53 p90 9.47
+       reuse: cumulative break-even q* (seeded order) 17 (windows 72 of 72) | B / mean saving 18.9 windows
+== nist CO2/CH4 273.0 N=241 build=0.205s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 4 max 10 single 0.18 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.09 ms max 0.3 | sweep med 0.9 ms | breakeven Q* med 267.0
+       time-matched ilat (n med 9): P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.00 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.00 P(PW FN) 0.00 | centre P(PW FN) 0.82 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 0.0e+00 largest single 0.0e+00 | n med 15
+       adapt_tm     P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 0.0e+00 largest single 0.0e+00
+       support_only P(miss set) 0.68 P(PW FN) 0.68 P(CW FP) 0.00 | missed sets med 2 share 0.40 | missed area med 1.2e-01 max 6.6e-01 largest single 4.7e-01
+       areas: closure max |.| 2.0e-13 | answers < 1e-4 of W: 3 of 321
+       E1 windows with >= 1 missed set 0.00 | pooled share of sets missed 0.000 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.50 | area in such faces med 0.00 | answers in such faces 0.22 | G8: ambiguous 0, closure gap max 2.0e-13, point RANGE 0
+       E10 T2: lines R_k med 3 vs all 51 | faces R_k med 4 vs all 148 | ratio med 37.7 p90 130.9 | sweep full (incl. Python pre) med 2.1 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 5 | its time / t_op median 0.19 p90 0.68
+       reuse: cumulative break-even q* (seeded order) never (>72) (windows 72 of 72) | B / mean saving 198.1 windows
+ k=10 |A| med 22 max 62 single 0.00 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.37 ms max 1.8 | sweep med 6.3 ms | breakeven Q* med 35.0
+       time-matched ilat (n med 17): P(miss set) 0.67 P(PW FN) 0.14 P(CW FP) 0.00 | ilat129: P(miss) 0.15 P(PW FN) 0.03 P(CW FP) 0.00 | adapt@time: P(miss) 0.80 P(PW FN) 0.26 | centre P(PW FN) 1.00 | elat33 P(miss) 0.53
+       ilat_tm      P(miss set) 0.46 P(PW FN) 0.04 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.4e-03 largest single 2.4e-03 | n med 30
+       adapt_tm     P(miss set) 0.47 P(PW FN) 0.06 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 8.3e-03 largest single 8.3e-03
+       support_only P(miss set) 0.99 P(PW FN) 0.94 P(CW FP) 0.01 | missed sets med 14 share 0.74 | missed area med 5.8e-01 max 8.7e-01 largest single 2.8e-01
+       areas: closure max |.| 1.1e-13 | answers < 1e-4 of W: 54 of 1762
+       E1 windows with >= 1 missed set 0.46 | pooled share of sets missed 0.037 | E1b missed area: median 0.0e+00, p90 7.2e-04
+       cutoff-driven (fixed support): windows with a multi-label face 0.88 | area in such faces med 0.31 | answers in such faces 0.41 | G8: ambiguous 0, closure gap max 1.1e-13, point RANGE 0
+       E10 T2: lines R_k med 16 vs all 51 | faces R_k med 20 vs all 148 | ratio med 7.2 p90 22.1 | sweep full (incl. Python pre) med 7.4 ms
+       E9 cost to completeness: windows complete by n 257 64/72 | smallest complete n median 33 | its time / t_op median 1.96 p90 9.46
+       reuse: cumulative break-even q* (seeded order) 33 (windows 72 of 72) | B / mean saving 34.3 windows
+ k=50 |A| med 130 max 1208 single 0.00 all-underfill 0.11 | wfail 0 sweep_eq 72/72 edge 0 | op med 2.77 ms max 33.9 | sweep med 56.8 ms | breakeven Q* med 3.7
+       time-matched ilat (n med 65): P(miss set) 0.93 P(PW FN) 0.06 P(CW FP) 0.00 | ilat129: P(miss) 0.69 P(PW FN) 0.04 P(CW FP) 0.00 | adapt@time: P(miss) 0.93 P(PW FN) 0.07 | centre P(PW FN) 1.00 | elat33 P(miss) 0.89
+       ilat_tm      P(miss set) 0.93 P(PW FN) 0.04 P(CW FP) 0.00 | missed sets med 11 share 0.10 | missed area med 8.0e-04 max 2.7e-02 largest single 8.3e-03 | n med 75
+       adapt_tm     P(miss set) 0.88 P(PW FN) 0.03 P(CW FP) 0.00 | missed sets med 14 share 0.11 | missed area med 7.1e-04 max 2.4e-02 largest single 1.4e-02
+       support_only P(miss set) 0.92 P(PW FN) 0.79 P(CW FP) 0.31 | missed sets med 90 share 0.82 | missed area med 5.9e-01 max 9.7e-01 largest single 2.7e-01
+       areas: closure max |.| 4.5e-10 | answers < 1e-4 of W: 6429 of 19537
+       E1 windows with >= 1 missed set 0.93 | pooled share of sets missed 0.158 | E1b missed area: median 8.0e-04, p90 2.6e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.85 | area in such faces med 0.27 | answers in such faces 0.31 | G8: ambiguous 0, closure gap max 5.8e-14, point RANGE 0
+       E10 T2: lines R_k med 51 vs all 51 | faces R_k med 146 vs all 148 | ratio med 1.0 p90 1.1 | sweep full (incl. Python pre) med 58.0 ms
+       E9 cost to completeness: windows complete by n 257 27/72 | smallest complete n median 65 | its time / t_op median 8.68 p90 33.86
+       reuse: cumulative break-even q* (seeded order) 3 (windows 72 of 72) | B / mean saving 3.0 windows
+== nist CO2/CH4 298.0 N=352 build=0.268s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 2 max 5 single 0.25 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.08 ms max 0.3 | sweep med 1.1 ms | breakeven Q* med 263.4
+       time-matched ilat (n med 9): P(miss set) 0.22 P(PW FN) 0.22 P(CW FP) 0.03 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.48 P(PW FN) 0.48 | centre P(PW FN) 0.75 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.08 P(PW FN) 0.08 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.9e-02 largest single 1.9e-02 | n med 14
+       adapt_tm     P(miss set) 0.43 P(PW FN) 0.43 P(CW FP) 0.03 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.9e-02 largest single 1.9e-02
+       support_only P(miss set) 0.64 P(PW FN) 0.64 P(CW FP) 0.00 | missed sets med 1 share 0.42 | missed area med 8.9e-03 max 4.7e-01 largest single 4.6e-01
+       areas: closure max |.| 2.7e-13 | answers < 1e-4 of W: 1 of 177
+       E1 windows with >= 1 missed set 0.08 | pooled share of sets missed 0.034 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.53 | area in such faces med 0.03 | answers in such faces 0.45 | G8: ambiguous 0, closure gap max 2.7e-13, point RANGE 0
+       E10 T2: lines R_k med 1 vs all 76 | faces R_k med 2 vs all 191 | ratio med 75.5 p90 276.0 | sweep full (incl. Python pre) med 2.7 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.40 p90 2.54
+       reuse: cumulative break-even q* (seeded order) never (>72) (windows 72 of 72) | B / mean saving 220.4 windows
+ k=10 |A| med 12 max 61 single 0.01 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.29 ms max 1.3 | sweep med 4.9 ms | breakeven Q* med 58.2
+       time-matched ilat (n med 17): P(miss set) 0.42 P(PW FN) 0.06 P(CW FP) 0.01 | ilat129: P(miss) 0.12 P(PW FN) 0.01 P(CW FP) 0.00 | adapt@time: P(miss) 0.58 P(PW FN) 0.18 | centre P(PW FN) 0.99 | elat33 P(miss) 0.32
+       ilat_tm      P(miss set) 0.35 P(PW FN) 0.06 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.9e-02 largest single 1.4e-02 | n med 26
+       adapt_tm     P(miss set) 0.40 P(PW FN) 0.08 P(CW FP) 0.04 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.7e-01 largest single 2.7e-01
+       support_only P(miss set) 0.96 P(PW FN) 0.86 P(CW FP) 0.06 | missed sets med 10 share 0.76 | missed area med 4.8e-01 max 9.1e-01 largest single 7.3e-01
+       areas: closure max |.| 1.7e-13 | answers < 1e-4 of W: 56 of 1223
+       E1 windows with >= 1 missed set 0.35 | pooled share of sets missed 0.045 | E1b missed area: median 0.0e+00, p90 6.3e-04
+       cutoff-driven (fixed support): windows with a multi-label face 0.88 | area in such faces med 0.48 | answers in such faces 0.40 | G8: ambiguous 0, closure gap max 1.7e-13, point RANGE 0
+       E10 T2: lines R_k med 9 vs all 76 | faces R_k med 10 vs all 191 | ratio med 16.9 p90 45.2 | sweep full (incl. Python pre) med 6.1 ms
+       E9 cost to completeness: windows complete by n 257 70/72 | smallest complete n median 17 | its time / t_op median 0.60 p90 15.94
+       reuse: cumulative break-even q* (seeded order) 59 (windows 72 of 72) | B / mean saving 56.2 windows
+ k=50 |A| med 76 max 631 single 0.00 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 2.06 ms max 20.1 | sweep med 53.1 ms | breakeven Q* med 5.2
+       time-matched ilat (n med 33): P(miss set) 0.88 P(PW FN) 0.00 P(CW FP) 0.03 | ilat129: P(miss) 0.67 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.96 P(PW FN) 0.06 | centre P(PW FN) 1.00 | elat33 P(miss) 0.86
+       ilat_tm      P(miss set) 0.85 P(PW FN) 0.00 P(CW FP) 0.01 | missed sets med 4 share 0.06 | missed area med 3.3e-04 max 1.4e-03 largest single 1.1e-03 | n med 64
+       adapt_tm     P(miss set) 0.82 P(PW FN) 0.01 P(CW FP) 0.01 | missed sets med 5 share 0.06 | missed area med 3.5e-04 max 2.8e-03 largest single 2.8e-03
+       support_only P(miss set) 1.00 P(PW FN) 0.99 P(CW FP) 0.31 | missed sets med 64 share 0.92 | missed area med 8.7e-01 max 9.8e-01 largest single 4.0e-01
+       areas: closure max |.| 9.2e-11 | answers < 1e-4 of W: 1329 of 8710
+       E1 windows with >= 1 missed set 0.85 | pooled share of sets missed 0.078 | E1b missed area: median 3.3e-04, p90 6.5e-04
+       cutoff-driven (fixed support): windows with a multi-label face 1.00 | area in such faces med 0.75 | answers in such faces 0.67 | G8: ambiguous 0, closure gap max 1.6e-13, point RANGE 0
+       E10 T2: lines R_k med 38 vs all 76 | faces R_k med 56 vs all 191 | ratio med 2.7 p90 7.7 | sweep full (incl. Python pre) med 55.1 ms
+       E9 cost to completeness: windows complete by n 257 31/72 | smallest complete n median 65 | its time / t_op median 2.90 p90 28.08
+       reuse: cumulative break-even q* (seeded order) 4 (windows 72 of 72) | B / mean saving 4.0 windows
+== nist CO2/H2 298.0 N=78 build=0.052s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 10; tie_junction sum 0
+ k=1  |A| med 4 max 15 single 0.29 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.06 ms max 0.1 | sweep med 0.7 ms | breakeven Q* med 86.0
+       time-matched ilat (n med 13): P(miss set) 0.04 P(PW FN) 0.04 P(CW FP) 0.00 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.02 P(PW FN) 0.02 | centre P(PW FN) 0.71 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 3.8e-02 largest single 2.3e-02 | n med 19
+       adapt_tm     P(miss set) 0.03 P(PW FN) 0.03 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.2e-01 largest single 1.2e-01
+       support_only P(miss set) 0.68 P(PW FN) 0.68 P(CW FP) 0.00 | missed sets med 1 share 0.37 | missed area med 8.2e-02 max 6.2e-01 largest single 4.4e-01
+       areas: closure max |.| 1.9e-13 | answers < 1e-4 of W: 1 of 437
+       E1 windows with >= 1 missed set 0.01 | pooled share of sets missed 0.005 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.57 | area in such faces med 0.04 | answers in such faces 0.44 | G8: ambiguous 0, closure gap max 1.9e-13, point RANGE 0
+       E10 T2: lines R_k med 3 vs all 22 | faces R_k med 4 vs all 32 | ratio med 7.0 p90 13.9 | sweep full (incl. Python pre) med 1.1 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 5 | its time / t_op median 0.34 p90 0.72
+       reuse: cumulative break-even q* (seeded order) 59 (windows 72 of 72) | B / mean saving 59.6 windows
+ k=10 |A| med 21 max 62 single 0.01 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.22 ms max 0.8 | sweep med 4.2 ms | breakeven Q* med 13.1
+       time-matched ilat (n med 17): P(miss set) 0.78 P(PW FN) 0.21 P(CW FP) 0.00 | ilat129: P(miss) 0.36 P(PW FN) 0.06 P(CW FP) 0.00 | adapt@time: P(miss) 0.82 P(PW FN) 0.35 | centre P(PW FN) 0.99 | elat33 P(miss) 0.67
+       ilat_tm      P(miss set) 0.67 P(PW FN) 0.18 P(CW FP) 0.00 | missed sets med 1 share 0.05 | missed area med 1.1e-04 max 1.7e-02 largest single 6.9e-03 | n med 33
+       adapt_tm     P(miss set) 0.65 P(PW FN) 0.21 P(CW FP) 0.01 | missed sets med 1 share 0.05 | missed area med 9.9e-05 max 4.5e-03 largest single 4.2e-03
+       support_only P(miss set) 0.96 P(PW FN) 0.76 P(CW FP) 0.08 | missed sets med 13 share 0.72 | missed area med 6.0e-01 max 8.8e-01 largest single 3.8e-01
+       areas: closure max |.| 7.8e-14 | answers < 1e-4 of W: 75 of 1691
+       E1 windows with >= 1 missed set 0.67 | pooled share of sets missed 0.064 | E1b missed area: median 1.1e-04, p90 5.6e-04
+       cutoff-driven (fixed support): windows with a multi-label face 0.90 | area in such faces med 0.41 | answers in such faces 0.41 | G8: ambiguous 0, closure gap max 7.8e-14, point RANGE 0
+       E10 T2: lines R_k med 15 vs all 22 | faces R_k med 18 vs all 32 | ratio med 1.8 p90 2.6 | sweep full (incl. Python pre) med 4.5 ms
+       E9 cost to completeness: windows complete by n 257 59/72 | smallest complete n median 65 | its time / t_op median 3.57 p90 42.16
+       reuse: cumulative break-even q* (seeded order) 9 (windows 72 of 72) | B / mean saving 12.0 windows
+ k=50 |A| med 33 max 140 single 0.00 all-underfill 0.14 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.54 ms max 4.4 | sweep med 23.2 ms | breakeven Q* med 2.3
+       time-matched ilat (n med 33): P(miss set) 0.79 P(PW FN) 0.00 P(CW FP) 0.03 | ilat129: P(miss) 0.58 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.81 P(PW FN) 0.00 | centre P(PW FN) 1.00 | elat33 P(miss) 0.69
+       ilat_tm      P(miss set) 0.74 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 2 share 0.05 | missed area med 1.4e-04 max 1.8e-02 largest single 1.2e-02 | n med 46
+       adapt_tm     P(miss set) 0.75 P(PW FN) 0.00 P(CW FP) 0.01 | missed sets med 2 share 0.06 | missed area med 1.8e-04 max 1.8e-02 largest single 1.2e-02
+       support_only P(miss set) 0.88 P(PW FN) 0.46 P(CW FP) 0.47 | missed sets med 12 share 0.36 | missed area med 3.1e-01 max 7.7e-01 largest single 2.8e-01
+       areas: closure max |.| 1.6e-12 | answers < 1e-4 of W: 236 of 3273
+       E1 windows with >= 1 missed set 0.74 | pooled share of sets missed 0.064 | E1b missed area: median 1.4e-04, p90 3.2e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.79 | area in such faces med 0.26 | answers in such faces 0.28 | G8: ambiguous 0, closure gap max 1.5e-13, point RANGE 0
+       E10 T2: lines R_k med 22 vs all 22 | faces R_k med 32 vs all 32 | ratio med 1.0 p90 1.0 | sweep full (incl. Python pre) med 23.5 ms
+       E9 cost to completeness: windows complete by n 257 42/72 | smallest complete n median 33 | its time / t_op median 3.19 p90 38.88
+       reuse: cumulative break-even q* (seeded order) 2 (windows 72 of 72) | B / mean saving 2.3 windows
+== nist CO2/N2 298.0 N=290 build=0.250s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 5 max 14 single 0.04 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.14 ms max 0.8 | sweep med 1.1 ms | breakeven Q* med 236.8
+       time-matched ilat (n med 17): P(miss set) 0.14 P(PW FN) 0.14 P(CW FP) 0.00 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.11 P(PW FN) 0.11 | centre P(PW FN) 0.96 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.06 P(PW FN) 0.06 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 3.9e-03 largest single 3.9e-03 | n med 18
+       adapt_tm     P(miss set) 0.08 P(PW FN) 0.08 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 3.9e-01 largest single 3.9e-01
+       support_only P(miss set) 0.83 P(PW FN) 0.83 P(CW FP) 0.00 | missed sets med 3 share 0.50 | missed area med 2.5e-01 max 6.8e-01 largest single 4.4e-01
+       areas: closure max |.| 2.8e-13 | answers < 1e-4 of W: 0 of 446
+       E1 windows with >= 1 missed set 0.06 | pooled share of sets missed 0.009 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.74 | area in such faces med 0.35 | answers in such faces 0.40 | G8: ambiguous 0, closure gap max 2.8e-13, point RANGE 0
+       E10 T2: lines R_k med 3 vs all 86 | faces R_k med 4 vs all 198 | ratio med 44.8 p90 98.6 | sweep full (incl. Python pre) med 2.0 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 5 | its time / t_op median 0.25 p90 1.33
+       reuse: cumulative break-even q* (seeded order) never (>72) (windows 72 of 72) | B / mean saving 169.0 windows
+ k=10 |A| med 44 max 130 single 0.00 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.90 ms max 3.6 | sweep med 9.0 ms | breakeven Q* med 30.6
+       time-matched ilat (n med 33): P(miss set) 0.85 P(PW FN) 0.49 P(CW FP) 0.00 | ilat129: P(miss) 0.46 P(PW FN) 0.11 P(CW FP) 0.00 | adapt@time: P(miss) 0.87 P(PW FN) 0.61 | centre P(PW FN) 1.00 | elat33 P(miss) 0.78
+       ilat_tm      P(miss set) 0.79 P(PW FN) 0.35 P(CW FP) 0.00 | missed sets med 2 share 0.06 | missed area med 2.8e-04 max 1.9e-02 largest single 5.8e-03 | n med 46
+       adapt_tm     P(miss set) 0.72 P(PW FN) 0.31 P(CW FP) 0.00 | missed sets med 2 share 0.05 | missed area med 1.9e-04 max 1.8e-02 largest single 1.6e-02
+       support_only P(miss set) 1.00 P(PW FN) 0.96 P(CW FP) 0.01 | missed sets med 38 share 0.87 | missed area med 7.8e-01 max 9.8e-01 largest single 4.7e-01
+       areas: closure max |.| 4.3e-10 | answers < 1e-4 of W: 207 of 3588
+       E1 windows with >= 1 missed set 0.79 | pooled share of sets missed 0.062 | E1b missed area: median 2.8e-04, p90 1.5e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.97 | area in such faces med 0.63 | answers in such faces 0.46 | G8: ambiguous 0, closure gap max 9.5e-14, point RANGE 0
+       E10 T2: lines R_k med 32 vs all 86 | faces R_k med 54 vs all 198 | ratio med 4.3 p90 12.3 | sweep full (incl. Python pre) med 10.1 ms
+       E9 cost to completeness: windows complete by n 257 46/72 | smallest complete n median 65 | its time / t_op median 3.75 p90 21.89
+       reuse: cumulative break-even q* (seeded order) 21 (windows 72 of 72) | B / mean saving 25.3 windows
+ k=50 |A| med 127 max 576 single 0.00 all-underfill 0.08 | wfail 0 sweep_eq 72/72 edge 0 | op med 3.81 ms max 29.5 | sweep med 76.5 ms | breakeven Q* med 3.5
+       time-matched ilat (n med 65): P(miss set) 0.96 P(PW FN) 0.25 P(CW FP) 0.01 | ilat129: P(miss) 0.85 P(PW FN) 0.12 P(CW FP) 0.00 | adapt@time: P(miss) 0.97 P(PW FN) 0.27 | centre P(PW FN) 1.00 | elat33 P(miss) 0.92
+       ilat_tm      P(miss set) 0.96 P(PW FN) 0.12 P(CW FP) 0.01 | missed sets med 8 share 0.07 | missed area med 4.0e-04 max 2.4e-02 largest single 1.8e-02 | n med 88
+       adapt_tm     P(miss set) 0.93 P(PW FN) 0.07 P(CW FP) 0.01 | missed sets med 10 share 0.07 | missed area med 4.2e-04 max 5.6e-02 largest single 1.8e-02
+       support_only P(miss set) 0.93 P(PW FN) 0.89 P(CW FP) 0.24 | missed sets med 96 share 0.80 | missed area med 7.7e-01 max 9.9e-01 largest single 3.0e-01
+       areas: closure max |.| 5.2e-10 | answers < 1e-4 of W: 2106 of 12818
+       E1 windows with >= 1 missed set 0.96 | pooled share of sets missed 0.080 | E1b missed area: median 4.0e-04, p90 3.0e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.92 | area in such faces med 0.47 | answers in such faces 0.47 | G8: ambiguous 0, closure gap max 1.8e-13, point RANGE 0
+       E10 T2: lines R_k med 80 vs all 86 | faces R_k med 148 vs all 198 | ratio med 1.4 p90 1.9 | sweep full (incl. Python pre) med 77.4 ms
+       E9 cost to completeness: windows complete by n 257 20/72 | smallest complete n median 129 | its time / t_op median 15.09 p90 28.31
+       reuse: cumulative break-even q* (seeded order) 3 (windows 72 of 72) | B / mean saving 3.3 windows
+== nistm C2H6/C2H4 298.0 N=47 build=0.023s windows*k=144 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 2 max 4 single 0.33 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.02 ms max 0.1 | sweep med 0.7 ms | breakeven Q* med 35.8
+       time-matched ilat (n med 9): P(miss set) 0.17 P(PW FN) 0.17 P(CW FP) 0.00 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.15 P(PW FN) 0.15 | centre P(PW FN) 0.67 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.04 P(PW FN) 0.04 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.4e-02 largest single 1.4e-02 | n med 11
+       adapt_tm     P(miss set) 0.08 P(PW FN) 0.08 P(CW FP) 0.07 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 3.6e-01 largest single 3.4e-01
+       support_only P(miss set) 0.62 P(PW FN) 0.62 P(CW FP) 0.18 | missed sets med 1 share 0.33 | missed area med 1.4e-02 max 4.4e-01 largest single 3.4e-01
+       areas: closure max |.| 6.4e-14 | answers < 1e-4 of W: 0 of 159
+       E1 windows with >= 1 missed set 0.04 | pooled share of sets missed 0.019 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.64 | area in such faces med 0.09 | answers in such faces 0.75 | G8: ambiguous 0, closure gap max 6.4e-14, point RANGE 0
+       E10 T2: lines R_k med 1 vs all 11 | faces R_k med 2 vs all 20 | ratio med 8.7 p90 27.8 | sweep full (incl. Python pre) med 0.9 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.74 p90 1.30
+       reuse: cumulative break-even q* (seeded order) 36 (windows 72 of 72) | B / mean saving 36.4 windows
+ k=10 |A| med 5 max 21 single 0.15 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.04 ms max 0.2 | sweep med 2.8 ms | breakeven Q* med 8.2
+       time-matched ilat (n med 9): P(miss set) 0.40 P(PW FN) 0.03 P(CW FP) 0.06 | ilat129: P(miss) 0.10 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.41 P(PW FN) 0.02 | centre P(PW FN) 0.85 | elat33 P(miss) 0.26
+       ilat_tm      P(miss set) 0.28 P(PW FN) 0.00 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 6.3e-02 largest single 2.6e-02 | n med 17
+       adapt_tm     P(miss set) 0.18 P(PW FN) 0.01 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 6.4e-03 largest single 6.4e-03
+       support_only P(miss set) 0.72 P(PW FN) 0.64 P(CW FP) 0.33 | missed sets med 3 share 0.50 | missed area med 2.6e-01 max 9.8e-01 largest single 4.6e-01
+       areas: closure max |.| 2.8e-13 | answers < 1e-4 of W: 11 of 585
+       E1 windows with >= 1 missed set 0.28 | pooled share of sets missed 0.072 | E1b missed area: median 0.0e+00, p90 4.6e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.67 | area in such faces med 0.77 | answers in such faces 0.40 | G8: ambiguous 0, closure gap max 2.8e-13, point RANGE 0
+       E10 T2: lines R_k med 4 vs all 11 | faces R_k med 6 vs all 20 | ratio med 3.2 p90 6.6 | sweep full (incl. Python pre) med 3.0 ms
+       E9 cost to completeness: windows complete by n 257 68/72 | smallest complete n median 9 | its time / t_op median 0.71 p90 7.17
+       reuse: cumulative break-even q* (seeded order) 5 (windows 72 of 72) | B / mean saving 6.2 windows
+== nistm C3H6/C3H8 298.0 N=36 build=0.015s windows*k=144 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 5 max 12 single 0.14 all-underfill 0.07 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.02 ms max 0.1 | sweep med 0.4 ms | breakeven Q* med 35.4
+       time-matched ilat (n med 9): P(miss set) 0.21 P(PW FN) 0.21 P(CW FP) 0.00 | ilat129: P(miss) 0.01 P(PW FN) 0.01 P(CW FP) 0.00 | adapt@time: P(miss) 0.00 P(PW FN) 0.00 | centre P(PW FN) 0.86 | elat33 P(miss) 0.03
+       ilat_tm      P(miss set) 0.07 P(PW FN) 0.07 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 3.1e-02 largest single 3.1e-02 | n med 16
+       adapt_tm     P(miss set) 0.04 P(PW FN) 0.04 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 6.6e-03 largest single 6.6e-03
+       support_only P(miss set) 0.65 P(PW FN) 0.65 P(CW FP) 0.01 | missed sets med 1 share 0.28 | missed area med 4.7e-02 max 7.1e-01 largest single 3.9e-01
+       areas: closure max |.| 6.3e-14 | answers < 1e-4 of W: 4 of 384
+       E1 windows with >= 1 missed set 0.07 | pooled share of sets missed 0.018 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.42 | area in such faces med 0.00 | answers in such faces 0.16 | G8: ambiguous 0, closure gap max 6.3e-14, point RANGE 0
+       E10 T2: lines R_k med 4 vs all 10 | faces R_k med 5 vs all 15 | ratio med 3.1 p90 12.9 | sweep full (incl. Python pre) med 0.7 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 7 | its time / t_op median 0.63 p90 2.62
+       reuse: cumulative break-even q* (seeded order) 26 (windows 72 of 72) | B / mean saving 30.4 windows
+ k=10 |A| med 11 max 42 single 0.10 all-underfill 0.14 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.07 ms max 0.3 | sweep med 3.2 ms | breakeven Q* med 4.8
+       time-matched ilat (n med 17): P(miss set) 0.54 P(PW FN) 0.32 P(CW FP) 0.01 | ilat129: P(miss) 0.38 P(PW FN) 0.22 P(CW FP) 0.00 | adapt@time: P(miss) 0.66 P(PW FN) 0.43 | centre P(PW FN) 0.89 | elat33 P(miss) 0.46
+       ilat_tm      P(miss set) 0.49 P(PW FN) 0.31 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 5.0e-02 largest single 2.4e-02 | n med 26
+       adapt_tm     P(miss set) 0.43 P(PW FN) 0.25 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.4e-02 largest single 1.0e-02
+       support_only P(miss set) 0.76 P(PW FN) 0.51 P(CW FP) 0.25 | missed sets med 4 share 0.39 | missed area med 2.3e-01 max 9.1e-01 largest single 5.0e-01
+       areas: closure max |.| 1.0e-10 | answers < 1e-4 of W: 48 of 1094
+       E1 windows with >= 1 missed set 0.49 | pooled share of sets missed 0.127 | E1b missed area: median 0.0e+00, p90 1.5e-02
+       cutoff-driven (fixed support): windows with a multi-label face 0.61 | area in such faces med 0.03 | answers in such faces 0.25 | G8: ambiguous 0, closure gap max 6.4e-14, point RANGE 0
+       E10 T2: lines R_k med 8 vs all 10 | faces R_k med 12 vs all 15 | ratio med 1.2 p90 1.4 | sweep full (incl. Python pre) med 3.4 ms
+       E9 cost to completeness: windows complete by n 257 51/72 | smallest complete n median 9 | its time / t_op median 0.67 p90 35.72
+       reuse: cumulative break-even q* (seeded order) 4 (windows 72 of 72) | B / mean saving 5.2 windows
+== nistm C3H8/CH4 298.0 N=31 build=0.013s windows*k=144 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 3 max 9 single 0.18 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.01 ms max 0.0 | sweep med 0.1 ms | breakeven Q* med 104.9
+       time-matched ilat (n med 9): P(miss set) 0.03 P(PW FN) 0.03 P(CW FP) 0.00 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.00 P(PW FN) 0.00 | centre P(PW FN) 0.82 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.3e-02 largest single 2.3e-02 | n med 14
+       adapt_tm     P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 0.0e+00 largest single 0.0e+00
+       support_only P(miss set) 0.56 P(PW FN) 0.56 P(CW FP) 0.00 | missed sets med 1 share 0.29 | missed area med 1.7e-02 max 5.1e-01 largest single 4.2e-01
+       areas: closure max |.| 6.2e-14 | answers < 1e-4 of W: 4 of 258
+       E1 windows with >= 1 missed set 0.01 | pooled share of sets missed 0.004 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.01 | area in such faces med 0.00 | answers in such faces 0.01 | G8: ambiguous 0, closure gap max 6.2e-14, point RANGE 0
+       E10 T2: lines R_k med 2 vs all 8 | faces R_k med 3 vs all 10 | ratio med 2.8 p90 4.4 | sweep full (incl. Python pre) med 0.3 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.42 p90 1.01
+       reuse: cumulative break-even q* (seeded order) 62 (windows 72 of 72) | B / mean saving 53.2 windows
+ k=10 |A| med 10 max 35 single 0.07 all-underfill 0.39 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.02 ms max 0.1 | sweep med 0.5 ms | breakeven Q* med 25.0
+       time-matched ilat (n med 17): P(miss set) 0.53 P(PW FN) 0.00 P(CW FP) 0.00 | ilat129: P(miss) 0.17 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.74 P(PW FN) 0.00 | centre P(PW FN) 0.90 | elat33 P(miss) 0.40
+       ilat_tm      P(miss set) 0.46 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.7e-02 largest single 1.2e-02 | n med 19
+       adapt_tm     P(miss set) 0.40 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.8e-02 largest single 2.1e-02
+       support_only P(miss set) 0.51 P(PW FN) 0.46 P(CW FP) 0.11 | missed sets med 1 share 0.06 | missed area med 1.0e-04 max 8.1e-01 largest single 2.1e-01
+       areas: closure max |.| 6.4e-14 | answers < 1e-4 of W: 40 of 796
+       E1 windows with >= 1 missed set 0.46 | pooled share of sets missed 0.073 | E1b missed area: median 0.0e+00, p90 9.0e-04
+       cutoff-driven (fixed support): windows with a multi-label face 0.21 | area in such faces med 0.00 | answers in such faces 0.09 | G8: ambiguous 0, closure gap max 6.4e-14, point RANGE 0
+       E10 T2: lines R_k med 8 vs all 8 | faces R_k med 10 vs all 10 | ratio med 1.0 p90 1.0 | sweep full (incl. Python pre) med 0.6 ms
+       E9 cost to completeness: windows complete by n 257 64/72 | smallest complete n median 17 | its time / t_op median 1.25 p90 34.20
+       reuse: cumulative break-even q* (seeded order) 10 (windows 72 of 72) | B / mean saving 12.3 windows
+== nistm CH4/H2 298.0 N=63 build=0.035s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 4 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 173
+ k=1  |A| med 2 max 8 single 0.21 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.04 ms max 0.1 | sweep med 0.5 ms | breakeven Q* med 77.5
+       time-matched ilat (n med 9): P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.04 P(PW FN) 0.04 | centre P(PW FN) 0.79 | elat33 P(miss) 0.00
+       ilat_tm      P(miss set) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 0.0e+00 largest single 0.0e+00 | n med 15
+       adapt_tm     P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.6e-01 largest single 2.6e-01
+       support_only P(miss set) 0.64 P(PW FN) 0.64 P(CW FP) 0.01 | missed sets med 1 share 0.33 | missed area med 1.9e-01 max 6.5e-01 largest single 6.0e-01
+       areas: closure max |.| 9.4e-14 | answers < 1e-4 of W: 3 of 208
+       E1 windows with >= 1 missed set 0.00 | pooled share of sets missed 0.000 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.62 | area in such faces med 0.44 | answers in such faces 0.43 | G8: ambiguous 0, closure gap max 9.4e-14, point RANGE 0
+       E10 T2: lines R_k med 1 vs all 11 | faces R_k med 2 vs all 14 | ratio med 7.0 p90 12.2 | sweep full (incl. Python pre) med 0.8 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.22 p90 0.50
+       reuse: cumulative break-even q* (seeded order) 56 (windows 72 of 72) | B / mean saving 57.6 windows
+ k=10 |A| med 10 max 41 single 0.01 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.09 ms max 0.4 | sweep med 2.7 ms | breakeven Q* med 13.3
+       time-matched ilat (n med 17): P(miss set) 0.38 P(PW FN) 0.06 P(CW FP) 0.00 | ilat129: P(miss) 0.08 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.45 P(PW FN) 0.15 | centre P(PW FN) 0.99 | elat33 P(miss) 0.24
+       ilat_tm      P(miss set) 0.22 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 4.7e-03 largest single 4.7e-03 | n med 23
+       adapt_tm     P(miss set) 0.26 P(PW FN) 0.08 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.3e-01 largest single 2.3e-01
+       support_only P(miss set) 0.96 P(PW FN) 0.83 P(CW FP) 0.24 | missed sets med 7 share 0.73 | missed area med 5.6e-01 max 9.2e-01 largest single 4.5e-01
+       areas: closure max |.| 2.4e-13 | answers < 1e-4 of W: 22 of 875
+       E1 windows with >= 1 missed set 0.22 | pooled share of sets missed 0.037 | E1b missed area: median 0.0e+00, p90 6.2e-04
+       cutoff-driven (fixed support): windows with a multi-label face 0.94 | area in such faces med 0.68 | answers in such faces 0.61 | G8: ambiguous 0, closure gap max 2.4e-13, point RANGE 0
+       E10 T2: lines R_k med 4 vs all 11 | faces R_k med 6 vs all 14 | ratio med 2.8 p90 5.0 | sweep full (incl. Python pre) med 3.0 ms
+       E9 cost to completeness: windows complete by n 257 70/72 | smallest complete n median 17 | its time / t_op median 0.47 p90 8.30
+       reuse: cumulative break-even q* (seeded order) 10 (windows 72 of 72) | B / mean saving 11.6 windows
+ k=50 |A| med 17 max 88 single 0.00 all-underfill 0.11 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.30 ms max 1.7 | sweep med 18.8 ms | breakeven Q* med 1.9
+       time-matched ilat (n med 33): P(miss set) 0.62 P(PW FN) 0.00 P(CW FP) 0.01 | ilat129: P(miss) 0.39 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.62 P(PW FN) 0.00 | centre P(PW FN) 1.00 | elat33 P(miss) 0.58
+       ilat_tm      P(miss set) 0.56 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 1 share 0.03 | missed area med 2.7e-06 max 1.6e-02 largest single 1.6e-02 | n med 34
+       adapt_tm     P(miss set) 0.53 P(PW FN) 0.00 P(CW FP) 0.00 | missed sets med 1 share 0.03 | missed area med 1.2e-07 max 4.5e-03 largest single 4.5e-03
+       support_only P(miss set) 0.78 P(PW FN) 0.24 P(CW FP) 0.46 | missed sets med 4 share 0.26 | missed area med 2.2e-01 max 5.9e-01 largest single 3.8e-01
+       areas: closure max |.| 9.2e-14 | answers < 1e-4 of W: 90 of 1691
+       E1 windows with >= 1 missed set 0.56 | pooled share of sets missed 0.062 | E1b missed area: median 2.7e-06, p90 2.8e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.61 | area in such faces med 0.16 | answers in such faces 0.21 | G8: ambiguous 0, closure gap max 9.2e-14, point RANGE 0
+       E10 T2: lines R_k med 11 vs all 11 | faces R_k med 14 vs all 14 | ratio med 1.0 p90 1.0 | sweep full (incl. Python pre) med 19.1 ms
+       E9 cost to completeness: windows complete by n 257 49/72 | smallest complete n median 17 | its time / t_op median 0.59 p90 13.48
+       reuse: cumulative break-even q* (seeded order) 2 (windows 72 of 72) | B / mean saving 1.9 windows
+== nistm CH4/N2 273.0 N=72 build=0.063s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 5 max 17 single 0.17 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.07 ms max 0.2 | sweep med 1.1 ms | breakeven Q* med 58.7
+       time-matched ilat (n med 17): P(miss set) 0.46 P(PW FN) 0.46 P(CW FP) 0.00 | ilat129: P(miss) 0.01 P(PW FN) 0.01 P(CW FP) 0.00 | adapt@time: P(miss) 0.44 P(PW FN) 0.44 | centre P(PW FN) 0.83 | elat33 P(miss) 0.29
+       ilat_tm      P(miss set) 0.39 P(PW FN) 0.39 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.5e-02 largest single 1.2e-02 | n med 18
+       adapt_tm     P(miss set) 0.18 P(PW FN) 0.18 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 3.0e-03 largest single 2.8e-03
+       support_only P(miss set) 0.67 P(PW FN) 0.67 P(CW FP) 0.07 | missed sets med 2 share 0.50 | missed area med 2.8e-01 max 9.3e-01 largest single 4.2e-01
+       areas: closure max |.| 6.4e-14 | answers < 1e-4 of W: 3 of 592
+       E1 windows with >= 1 missed set 0.39 | pooled share of sets missed 0.083 | E1b missed area: median 0.0e+00, p90 1.7e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.64 | area in such faces med 0.60 | answers in such faces 0.40 | G8: ambiguous 0, closure gap max 6.4e-14, point RANGE 0
+       E10 T2: lines R_k med 4 vs all 24 | faces R_k med 4 vs all 45 | ratio med 5.9 p90 19.8 | sweep full (incl. Python pre) med 1.5 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 7 | its time / t_op median 1.22 p90 6.89
+       reuse: cumulative break-even q* (seeded order) 35 (windows 72 of 72) | B / mean saving 38.7 windows
+ k=10 |A| med 22 max 135 single 0.03 all-underfill 0.07 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.19 ms max 2.1 | sweep med 6.1 ms | breakeven Q* med 10.8
+       time-matched ilat (n med 17): P(miss set) 0.61 P(PW FN) 0.21 P(CW FP) 0.00 | ilat129: P(miss) 0.47 P(PW FN) 0.06 P(CW FP) 0.00 | adapt@time: P(miss) 0.75 P(PW FN) 0.36 | centre P(PW FN) 0.93 | elat33 P(miss) 0.57
+       ilat_tm      P(miss set) 0.58 P(PW FN) 0.11 P(CW FP) 0.00 | missed sets med 3 share 0.06 | missed area med 2.5e-04 max 1.6e-02 largest single 4.3e-03 | n med 33
+       adapt_tm     P(miss set) 0.56 P(PW FN) 0.11 P(CW FP) 0.00 | missed sets med 2 share 0.05 | missed area med 4.7e-05 max 2.6e-03 largest single 1.9e-03
+       support_only P(miss set) 0.83 P(PW FN) 0.75 P(CW FP) 0.19 | missed sets med 18 share 0.76 | missed area med 4.5e-01 max 9.6e-01 largest single 4.9e-01
+       areas: closure max |.| 5.4e-12 | answers < 1e-4 of W: 418 of 3277
+       E1 windows with >= 1 missed set 0.58 | pooled share of sets missed 0.122 | E1b missed area: median 2.5e-04, p90 1.0e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.81 | area in such faces med 0.29 | answers in such faces 0.36 | G8: ambiguous 0, closure gap max 5.4e-14, point RANGE 0
+       E10 T2: lines R_k med 20 vs all 24 | faces R_k med 30 vs all 45 | ratio med 1.2 p90 2.1 | sweep full (incl. Python pre) med 6.5 ms
+       E9 cost to completeness: windows complete by n 257 42/72 | smallest complete n median 13 | its time / t_op median 0.67 p90 7.24
+       reuse: cumulative break-even q* (seeded order) 8 (windows 72 of 72) | B / mean saving 8.1 windows
+ k=50 |A| med 45 max 418 single 0.01 all-underfill 0.26 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.35 ms max 6.0 | sweep med 28.5 ms | breakeven Q* med 2.2
+       time-matched ilat (n med 33): P(miss set) 0.65 P(PW FN) 0.01 P(CW FP) 0.00 | ilat129: P(miss) 0.51 P(PW FN) 0.01 P(CW FP) 0.00 | adapt@time: P(miss) 0.76 P(PW FN) 0.02 | centre P(PW FN) 0.94 | elat33 P(miss) 0.62
+       ilat_tm      P(miss set) 0.61 P(PW FN) 0.03 P(CW FP) 0.00 | missed sets med 4 share 0.11 | missed area med 3.6e-04 max 1.4e-02 largest single 5.2e-03 | n med 42
+       adapt_tm     P(miss set) 0.61 P(PW FN) 0.01 P(CW FP) 0.00 | missed sets med 6 share 0.10 | missed area med 3.0e-04 max 9.8e-03 largest single 7.3e-03
+       support_only P(miss set) 0.76 P(PW FN) 0.54 P(CW FP) 0.65 | missed sets med 8 share 0.36 | missed area med 2.9e-01 max 8.6e-01 largest single 4.8e-01
+       areas: closure max |.| 1.5e-10 | answers < 1e-4 of W: 1676 of 6403
+       E1 windows with >= 1 missed set 0.61 | pooled share of sets missed 0.179 | E1b missed area: median 3.6e-04, p90 3.4e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.68 | area in such faces med 0.25 | answers in such faces 0.16 | G8: ambiguous 0, closure gap max 7.6e-14, point RANGE 0
+       E10 T2: lines R_k med 24 vs all 24 | faces R_k med 45 vs all 45 | ratio med 1.0 p90 1.0 | sweep full (incl. Python pre) med 29.0 ms
+       E9 cost to completeness: windows complete by n 257 35/72 | smallest complete n median 9 | its time / t_op median 0.63 p90 9.67
+       reuse: cumulative break-even q* (seeded order) 3 (windows 72 of 72) | B / mean saving 2.1 windows
+== nistm CH4/N2 298.0 N=178 build=0.155s windows*k=216 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 3 max 5 single 0.18 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.09 ms max 0.3 | sweep med 0.9 ms | breakeven Q* med 193.7
+       time-matched ilat (n med 9): P(miss set) 0.08 P(PW FN) 0.08 P(CW FP) 0.03 | ilat129: P(miss) 0.00 P(PW FN) 0.00 P(CW FP) 0.00 | adapt@time: P(miss) 0.34 P(PW FN) 0.34 | centre P(PW FN) 0.82 | elat33 P(miss) 0.01
+       ilat_tm      P(miss set) 0.03 P(PW FN) 0.03 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 7.8e-03 largest single 7.8e-03 | n med 18
+       adapt_tm     P(miss set) 0.29 P(PW FN) 0.29 P(CW FP) 0.11 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.6e-02 largest single 2.6e-02
+       support_only P(miss set) 0.72 P(PW FN) 0.72 P(CW FP) 0.06 | missed sets med 1 share 0.50 | missed area med 8.8e-02 max 5.7e-01 largest single 4.9e-01
+       areas: closure max |.| 1.9e-13 | answers < 1e-4 of W: 0 of 198
+       E1 windows with >= 1 missed set 0.03 | pooled share of sets missed 0.010 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.72 | area in such faces med 0.58 | answers in such faces 0.59 | G8: ambiguous 0, closure gap max 1.9e-13, point RANGE 0
+       E10 T2: lines R_k med 1 vs all 50 | faces R_k med 2 vs all 113 | ratio med 49.8 p90 210.9 | sweep full (incl. Python pre) med 1.8 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.19 p90 0.74
+       reuse: cumulative break-even q* (seeded order) never (>72) (windows 72 of 72) | B / mean saving 145.4 windows
+ k=10 |A| med 12 max 51 single 0.00 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.22 ms max 0.9 | sweep med 5.1 ms | breakeven Q* med 31.4
+       time-matched ilat (n med 17): P(miss set) 0.61 P(PW FN) 0.46 P(CW FP) 0.03 | ilat129: P(miss) 0.12 P(PW FN) 0.01 P(CW FP) 0.00 | adapt@time: P(miss) 0.67 P(PW FN) 0.62 | centre P(PW FN) 1.00 | elat33 P(miss) 0.46
+       ilat_tm      P(miss set) 0.43 P(PW FN) 0.25 P(CW FP) 0.03 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 1.2e-02 largest single 7.5e-03 | n med 27
+       adapt_tm     P(miss set) 0.40 P(PW FN) 0.25 P(CW FP) 0.01 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 2.9e-03 largest single 2.9e-03
+       support_only P(miss set) 0.99 P(PW FN) 0.96 P(CW FP) 0.19 | missed sets med 10 share 0.78 | missed area med 5.9e-01 max 9.1e-01 largest single 5.0e-01
+       areas: closure max |.| 5.8e-11 | answers < 1e-4 of W: 41 of 1252
+       E1 windows with >= 1 missed set 0.43 | pooled share of sets missed 0.055 | E1b missed area: median 0.0e+00, p90 1.1e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.94 | area in such faces med 0.78 | answers in such faces 0.64 | G8: ambiguous 0, closure gap max 4.1e-13, point RANGE 0
+       E10 T2: lines R_k med 8 vs all 50 | faces R_k med 9 vs all 113 | ratio med 8.2 p90 28.9 | sweep full (incl. Python pre) med 5.8 ms
+       E9 cost to completeness: windows complete by n 257 65/72 | smallest complete n median 33 | its time / t_op median 1.74 p90 8.89
+       reuse: cumulative break-even q* (seeded order) 17 (windows 72 of 72) | B / mean saving 20.7 windows
+ k=50 |A| med 60 max 659 single 0.00 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 2.06 ms max 14.2 | sweep med 50.5 ms | breakeven Q* med 3.2
+       time-matched ilat (n med 65): P(miss set) 0.71 P(PW FN) 0.06 P(CW FP) 0.06 | ilat129: P(miss) 0.57 P(PW FN) 0.04 P(CW FP) 0.01 | adapt@time: P(miss) 0.74 P(PW FN) 0.10 | centre P(PW FN) 1.00 | elat33 P(miss) 0.69
+       ilat_tm      P(miss set) 0.68 P(PW FN) 0.04 P(CW FP) 0.04 | missed sets med 5 share 0.07 | missed area med 2.7e-04 max 4.9e-03 largest single 2.5e-03 | n med 77
+       adapt_tm     P(miss set) 0.65 P(PW FN) 0.03 P(CW FP) 0.03 | missed sets med 4 share 0.06 | missed area med 1.9e-04 max 1.7e-03 largest single 9.2e-04
+       support_only P(miss set) 1.00 P(PW FN) 0.90 P(CW FP) 0.36 | missed sets med 46 share 0.91 | missed area med 8.0e-01 max 9.7e-01 largest single 4.5e-01
+       areas: closure max |.| 1.4e-10 | answers < 1e-4 of W: 2455 of 8576
+       E1 windows with >= 1 missed set 0.68 | pooled share of sets missed 0.174 | E1b missed area: median 2.7e-04, p90 1.8e-03
+       cutoff-driven (fixed support): windows with a multi-label face 0.94 | area in such faces med 0.63 | answers in such faces 0.56 | G8: ambiguous 0, closure gap max 9.4e-14, point RANGE 0
+       E10 T2: lines R_k med 37 vs all 50 | faces R_k med 74 vs all 113 | ratio med 1.7 p90 3.0 | sweep full (incl. Python pre) med 51.3 ms
+       E9 cost to completeness: windows complete by n 257 33/72 | smallest complete n median 33 | its time / t_op median 0.67 p90 4.35
+       reuse: cumulative break-even q* (seeded order) 3 (windows 72 of 72) | B / mean saving 2.3 windows
+== nistm N2/O2 298.0 N=33 build=0.011s windows*k=144 | G3 build near_tangent 0 unresolved 0 tie_junction 0 | load 0.2724609375
+   G3 sweep sub-index: windows*k with unresolved > 0 or swap_guard > 0: 0 (excluded from E5); near_tangent sum 0; tie_junction sum 0
+ k=1  |A| med 3 max 7 single 0.24 all-underfill 0.00 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.02 ms max 0.1 | sweep med 0.3 ms | breakeven Q* med 34.1
+       time-matched ilat (n med 9): P(miss set) 0.03 P(PW FN) 0.03 P(CW FP) 0.00 | ilat129: P(miss) 0.01 P(PW FN) 0.01 P(CW FP) 0.00 | adapt@time: P(miss) 0.00 P(PW FN) 0.00 | centre P(PW FN) 0.76 | elat33 P(miss) 0.01
+       ilat_tm      P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 4.3e-05 largest single 4.3e-05 | n med 14
+       adapt_tm     P(miss set) 0.01 P(PW FN) 0.01 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 4.3e-05 largest single 4.3e-05
+       support_only P(miss set) 0.28 P(PW FN) 0.28 P(CW FP) 0.00 | missed sets med 0 share 0.00 | missed area med 0.0e+00 max 4.3e-01 largest single 4.3e-01
+       areas: closure max |.| 6.4e-14 | answers < 1e-4 of W: 3 of 211
+       E1 windows with >= 1 missed set 0.01 | pooled share of sets missed 0.005 | E1b missed area: median 0.0e+00, p90 0.0e+00
+       cutoff-driven (fixed support): windows with a multi-label face 0.06 | area in such faces med 0.00 | answers in such faces 0.04 | G8: ambiguous 0, closure gap max 6.4e-14, point RANGE 0
+       E10 T2: lines R_k med 2 vs all 8 | faces R_k med 2 vs all 12 | ratio med 5.6 p90 20.2 | sweep full (incl. Python pre) med 0.5 ms
+       E9 cost to completeness: windows complete by n 257 72/72 | smallest complete n median 3 | its time / t_op median 0.47 p90 1.25
+       reuse: cumulative break-even q* (seeded order) 21 (windows 72 of 72) | B / mean saving 25.4 windows
+ k=10 |A| med 12 max 89 single 0.14 all-underfill 0.10 | wfail 0 sweep_eq 72/72 edge 0 | op med 0.06 ms max 0.5 | sweep med 2.9 ms | breakeven Q* med 4.0
+       time-matched ilat (n med 17): P(miss set) 0.56 P(PW FN) 0.10 P(CW FP) 0.01 | ilat129: P(miss) 0.46 P(PW FN) 0.07 P(CW FP) 0.00 | adapt@time: P(miss) 0.73 P(PW FN) 0.14 | centre P(PW FN) 0.83 | elat33 P(miss) 0.51
+       ilat_tm      P(miss set) 0.56 P(PW FN) 0.10 P(CW FP) 0.00 | missed sets med 1 share 0.09 | missed area med 2.3e-04 max 4.1e-02 largest single 1.8e-02 | n med 24
+       adapt_tm     P(miss set) 0.51 P(PW FN) 0.07 P(CW FP) 0.00 | missed sets med 1 share 0.06 | missed area med 1.7e-05 max 2.3e-02 largest single 1.1e-02
+       support_only P(miss set) 0.74 P(PW FN) 0.60 P(CW FP) 0.22 | missed sets med 8 share 0.51 | missed area med 2.8e-01 max 8.7e-01 largest single 4.7e-01
+       areas: closure max |.| 6.7e-14 | answers < 1e-4 of W: 196 of 1708
+       E1 windows with >= 1 missed set 0.56 | pooled share of sets missed 0.263 | E1b missed area: median 2.3e-04, p90 1.8e-02
+       cutoff-driven (fixed support): windows with a multi-label face 0.68 | area in such faces med 0.31 | answers in such faces 0.28 | G8: ambiguous 0, closure gap max 6.7e-14, point RANGE 0
+       E10 T2: lines R_k med 8 vs all 8 | faces R_k med 10 vs all 12 | ratio med 1.1 p90 1.5 | sweep full (incl. Python pre) med 3.1 ms
+       E9 cost to completeness: windows complete by n 257 41/72 | smallest complete n median 3 | its time / t_op median 0.80 p90 5.42
+       reuse: cumulative break-even q* (seeded order) 3 (windows 72 of 72) | B / mean saving 4.1 windows

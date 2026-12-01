@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the manuscript when using this research software."
 type: software
-title: "Transporting Root Evidence for Repeated Adsorption Ranking"
+title: "Exact Window Top-k Queries over Implicit Equilibrium Rankings with Finite Support"
 authors:
   - family-names: Wang
     given-names: Zijia
@@ -18,12 +18,12 @@ authors:
   - family-names: Nie
     given-names: Binjian
     affiliation: "University of Oxford, United Kingdom"
-version: 0.1.0
-date-released: 2026-11-08
+version: 0.2.0
+date-released: 2026-12-01
 repository-code: "https://github.com/OliverDOU776/Transporting-Root-Evidence-for-Repeated-Adsorption-Ranking"
 preferred-citation:
   type: unpublished
-  title: "Transporting Root Evidence for Repeated Adsorption Ranking"
+  title: "Exact Window Top-k Queries over Implicit Equilibrium Rankings with Finite Support"
   authors:
     - family-names: Wang
       given-names: Zijia

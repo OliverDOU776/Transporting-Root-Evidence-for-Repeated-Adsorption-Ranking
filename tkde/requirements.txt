@@ -1,0 +1,8 @@
+# Python 3.12 (runs used 3.12.14). Versions are those of the environment that produced the paper's results.
+numpy==2.5.5          # everything
+scipy==1.18.1         # independent 2D oracle (code/oracle2d/arr.py)
+mpmath==1.4.1         # paper/scripts/check_monotone_bump.py, fixture_subfloor.py, fixture_contact_exact.py
+chemicals==1.5.2      # Antoine stress test (Landolt Antoine table shipped inside the package); pulls fluids 1.3.1
+pandas==3.1.1         # Antoine table loading (code/antoine/ant_common.py)
+matplotlib==3.11.2    # figure scripts (paper/figures)
+pymupdf==2.2          # figure scripts: font and size checks on the written PDF

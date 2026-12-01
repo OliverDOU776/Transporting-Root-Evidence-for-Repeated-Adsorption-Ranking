@@ -1,0 +1,175 @@
+{
+ "contact": {
+  "delta_target": 0.0,
+  "x": 0.887001808580389,
+  "pi_a_1_minus_1": 0.0,
+  "max_gap": 0.0,
+  "argmax_gap": 1.0,
+  "events": [
+   9.999999999999994e-08,
+   0.9999999880847562,
+   1.0000000000000389,
+   2.0
+  ],
+  "near_tangent": 2,
+  "tie_junction": 0,
+  "unresolved": 0,
+  "labels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "witnesses": [
+   [
+    0.4999999980141326,
+    0.4999999980141326
+   ],
+   [
+    0.4833333293615854,
+    0.4833333293615854
+   ]
+  ],
+  "resolve_labels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "witness_fail": 0,
+  "shares_ly": [
+   1.1855605767012482e-07,
+   0.9999998814439396
+  ],
+  "D_ly": 0.0,
+  "dropped": 0,
+  "below": 0,
+  "beyond": 0,
+  "ambiguous": 0.0,
+  "plan_labels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "plan_events": 3,
+  "plan_near_tangent": 2,
+  "plan_tie_junction": 0
+ },
+ "cross": {
+  "delta_target": 1e-09,
+  "x": 0.8870018102431145,
+  "pi_a_1_minus_1": 1.000000082740371e-09,
+  "max_gap": 1.000000082740371e-09,
+  "argmax_gap": 1.0,
+  "events": [
+   9.999999999999994e-08,
+   0.9999395894052491,
+   1.0001000033375405,
+   2.0
+  ],
+  "near_tangent": 0,
+  "tie_junction": 0,
+  "unresolved": 0,
+  "labels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "witnesses": [
+   [
+    0.5000065987904649,
+    0.5000065987904649
+   ],
+   [
+    0.48331319646841636,
+    0.48331319646841636
+   ]
+  ],
+  "resolve_labels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "witness_fail": 0,
+  "shares_ly": [
+   0.001595362973742396,
+   0.9984046370262546
+  ],
+  "D_ly": 0.0,
+  "dropped": 0,
+  "below": 0,
+  "beyond": 0,
+  "ambiguous": 0.0,
+  "plan_labels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "plan_events": 3,
+  "plan_near_tangent": 0,
+  "plan_tie_junction": 0
+ },
+ "apart": {
+  "delta_target": -1e-09,
+  "x": 0.8870018069176634,
+  "pi_a_1_minus_1": -9.999999717180685e-10,
+  "max_gap": -9.999999717180685e-10,
+  "argmax_gap": 1.0,
+  "events": [
+   9.999999999999994e-08,
+   2.0
+  ],
+  "near_tangent": 0,
+  "tie_junction": 0,
+  "unresolved": 0,
+  "labels": [
+   [
+    1
+   ]
+  ],
+  "witnesses": [
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "resolve_labels": [
+   [
+    1
+   ]
+  ],
+  "witness_fail": 0,
+  "shares_ly": [
+   1.0
+  ],
+  "D_ly": 0.0,
+  "dropped": 0,
+  "below": 0,
+  "beyond": 0,
+  "ambiguous": 0.0,
+  "plan_labels": [
+   [
+    1
+   ]
+  ],
+  "plan_events": 1,
+  "plan_near_tangent": 0,
+  "plan_tie_junction": 0
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "src": "nist",
+ "fam": "CO2/CH4",
+ "T": 298,
+ "window": "w0.6_h0.2_c5",
+ "win": [
+  0.05069420344681204,
+  3.198587998733917,
+  0.527736527320481,
+  0.723736527320481
+ ],
+ "k": 1,
+ "mode": "tight",
+ "intractable": false,
+ "Q": [
+  [
+   0.026753182882298547,
+   0.023941020564513492
+  ],
+  [
+   0.0366892467578737,
+   0.014004956688938336
+  ],
+  [
+   2.314934970532652,
+   0.8836530282012649
+  ],
+  [
+   1.6880117227808047,
+   1.5105762759531125
+  ]
+ ],
+ "areaQ": 1.00238273777139,
+ "n_answers": 3,
+ "params": {
+  "CMAX": 40,
+  "LMAX": 24,
+  "n0": 8,
+  "DMAX": 16
+ },
+ "answers": [
+  {
+   "ans": [
+    102
+   ],
+   "area": 0.9887758435139109,
+   "area_rel": 0.9864254503347378,
+   "feed": [
+    1.6381121247666677,
+    1.4569414472832358
+   ],
+   "feed_trap_area": 0.0019031781589909985
+  },
+  {
+   "ans": [
+    222
+   ],
+   "area": 0.013524797028861524,
+   "area_rel": 0.013492647587817975,
+   "feed": [
+    0.17526663169209572,
+    0.14477161029777266
+   ],
+   "feed_trap_area": 1.8715485545544837e-05
+  },
+  {
+   "ans": [
+    204
+   ],
+   "area": 8.209722861980139e-05,
+   "area_rel": 8.190207744631475e-05,
+   "feed": [
+    0.07731924157110562,
+    0.06002602311692587
+   ],
+   "feed_trap_area": 1.3027078269054838e-06
+  }
+ ],
+ "area_sum_rel_err": 5.227796208743037e-14,
+ "stats": {
+  "boxes": 16976,
+  "leaves": 12748,
+  "split_cmax": 4227,
+  "split_lmax": 1,
+  "maxdepth_leaves": 0,
+  "faces": 50326,
+  "traps": 77446,
+  "max_lines_leaf": 24,
+  "max_cpp_leaf": 40,
+  "consist_checked": 18529,
+  "consist_viol": 0,
+  "area_sum": 1.0023827377714425,
+  "eval_points": 68855
+ },
+ "consist_viol": [],
+ "check5b": {
+  "n": 4000,
+  "bad": 0,
+  "examples": []
+ },
+ "check5c": {
+  "n": 600,
+  "bad": 0,
+  "examples": []
+ },
+ "xing": {
+  "pairs_searched": 3638,
+  "pairs_with_crossing": 942,
+  "crossings": 1060,
+  "kinds": {
+   "x": 1060
+  },
+  "finder_stats": {
+   "pairs": 3638,
+   "intervals": 120707,
+   "zeros": 1060,
+   "lowconf": 0,
+   "bands": 0,
+   "bands_resolved": 0,
+   "unresolved": 0,
+   "coinc_end": 0,
+   "coinc_full": 0,
+   "flat_flag": 0,
+   "max_zero_unc": 9.92607231458089e-14,
+   "dec_evals": 465,
+   "dec_refined": 33
+  },
+  "unresolved": [],
+  "sec": 2.521639585494995
+ },
+ "root_stats": {
+  "pinv_over": 605630,
+  "pinv_over_maxrel": 2.1734373725862687e-16,
+  "root_bracket_7e-15": 112
+ },
+ "sec_oracle": 43.52643060684204,
+ "sec_total": 49.371336698532104,
+ "finished_utc": "2026-11-28T03:17:15Z"
+}

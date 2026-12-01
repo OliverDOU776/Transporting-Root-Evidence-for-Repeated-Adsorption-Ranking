@@ -1,0 +1,88 @@
+"""Analytic fixture requested by four tkde_r1 referees (r1, r2, geo, app "most informative missing test"; PLAN 2026-12-01): one
+label whose winning region is split into two pieces, each below the prototype's piece floor (1e-12 area(Q), feed space) while
+their sum is above it. Runs the frozen prototype (code/collapse_cpp, read-only imports) and reports what it returns and what its
+status record says.
+Rows (linear pure tables q = K p, so v_j(z) = z / r_j, roots Z_j = f_1 + r_j f_2, support f_1 + r_j f_2 <= U_j), k = 1:
+  A: r = 1, U = 2            (wins where supported)
+  B: r = 2, U = 2.5 + eps    (wins on the sliver f_1 + f_2 > 2, f_1 + 2 f_2 <= U_B near the corner (1.5, 0.5) of Q)
+  C: r = 3, U = 100          (wins elsewhere)
+  E: r = 5, U = 2.5 + eps / sqrt(2)  (never wins; its cap is a prefix change, i.e. a slab boundary that cuts B's sliver in two)
+Q = [0.5, 1.5]^2 (feed space, area 1). B's sliver is the triangle (1.5, 0.5), (1.5, 0.5 + eps/2), (1.5 - eps, 0.5 + eps) of area
+eps^2 / 4; the slab boundary f_1 + 2 f_2 = U_E splits it into two pieces of area eps^2 / 8 each. eps^2 / 4 = 1.5e-12.
+Variant "noE": the same pool without row E (one piece of 1.5e-12). Writes results/analysis/fixture_subfloor.json and
+paper/generated/fixture.tex."""
+import json, math, sys
+from pathlib import Path
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(ROOT / "code/collapse"), str(ROOT / "code/window"), str(ROOT / "code/collapse_cpp")]
+import wcore as W  # noqa: E402
+from cindex_cpp import CppIndex  # noqa: E402
+from wop_cpp import window_labels_cpp  # noqa: E402
+
+EPS = math.sqrt(4 * 1.5e-12)
+
+
+def table(K, pmax): return dict(p=[1.0, float(pmax)], q=[float(K), float(K * pmax)])
+
+
+def pool(rows):
+    curves, pairs = [], []
+    for r, U in rows:
+        curves += [table(1.0, U), table(r, 1e4)]; pairs.append((len(curves) - 2, len(curves) - 1))
+    return W.Pool(curves, np.array(pairs, np.int64))
+
+
+def ly_area(poly):  # (ln P, y) area of a feed-space triangle: int 1 / (f1 + f2)^2 df, 30-digit adaptive quadrature
+    import mpmath as mp
+    mp.mp.dps = 30; (x0, y0), (x1, y1), (x2, y2) = [(mp.mpf(a), mp.mpf(b)) for a, b in poly]
+    jac = abs((x1 - x0) * (y2 - y0) - (x2 - x0) * (y1 - y0))
+    g = lambda u, v: 1 / ((x0 + u * (x1 - x0) + v * (x2 - x0)) + (y0 + u * (y1 - y0) + v * (y2 - y0))) ** 2
+    return float(jac * mp.quad(lambda u: mp.quad(lambda v: g(u, v), [0, 1 - u]), [0, 1]))
+
+
+def run(rows, names):
+    Pl = pool(rows); U = np.array([u for _, u in rows])
+    cx = CppIndex(Pl, 50, 1e-7, float(U.max()) * 1.0001, 128)
+    Q = [(0.5, 0.5), (1.5, 0.5), (1.5, 1.5), (0.5, 1.5)]
+    lab, wit, st = window_labels_cpp(cx, Q, 1, want_area=True)
+    aQf, aQl = st["area_Q"]; ex = st["extra"]
+    labels = {"+".join(names[i] for i in l): dict(feed_share=st["area"][l][0] / aQf, ly_share=st["area"][l][1] / aQl) for l in lab}
+    D = (ex["dropped_area"] + ex["tiny_area"]) / aQl; gap = sum(v["ly_share"] for v in labels.values()) + D - 1
+    return dict(labels=labels, D_ly=D, gap=gap, dropped=st["dropped"], tiny=st["tiny_faces"], below=st["below_zmin"], beyond=st["beyond"],
+                ambiguous=ex["ambiguous"], events=len(cx.B), unresolved=int(cx.unresolved))
+
+
+tri = [(1.5, 0.5), (1.5, 0.5 + EPS / 2), (1.5 - EPS, 0.5 + EPS)]
+aQl = ly_area([(0.5, 0.5), (1.5, 0.5), (1.5, 1.5)]) + ly_area([(0.5, 0.5), (1.5, 1.5), (0.5, 1.5)])
+B_feed = EPS ** 2 / 4; B_ly = ly_area(tri) / aQl
+res = dict(eps=EPS, B_feed_share=B_feed, B_ly_share=B_ly, piece_feed_share=B_feed / 2,
+           split=run([(1, 2.0), (2, 2.5 + EPS), (3, 100.0), (5, 2.5 + EPS / math.sqrt(2))], "ABCE"),
+           noE=run([(1, 2.0), (2, 2.5 + EPS), (3, 100.0)], "ABC"))
+(ROOT / "results/analysis/fixture_subfloor.json").write_text(json.dumps(res, indent=1)); print(json.dumps(res, indent=1))
+s, n = res["split"], res["noE"]
+assert "B" not in s["labels"] and "B" in n["labels"], "unexpected fixture outcome"
+assert s["D_ly"] + abs(s["gap"]) >= B_ly * (1 - 1e-9), "omission bound violated"
+
+
+def sci(x):
+    if x == 0: return "0"
+    e = int(math.floor(math.log10(abs(x)))); m = x / 10 ** e
+    return "\\ensuremath{" + f"{m:.1f}\\times 10^{{{e}}}" + "}"
+
+def sci_up(x, d=1):
+    """upper bounds ("at most", "within"): mantissa rounded UP (PLAN 2026-12-01; 5.23e-10 had been printed as <= 5.2e-10)."""
+    if x == 0: return "0"
+    e = int(math.floor(math.log10(abs(x)))); m = math.ceil(abs(x) / 10 ** e * 10 ** d - 1e-9) / 10 ** d
+    if m >= 10: m, e = m / 10, e + 1
+    return "\\ensuremath{" + f"{m:.{d}f}\\times 10^{{{e}}}" + "}"
+
+
+
+M = dict(FixBShareFeed=sci(B_feed), FixPieceShareFeed=sci(B_feed / 2), FixBShareLy=sci(B_ly), FixSplitDLy=sci(s["D_ly"]),
+         FixSplitGap=sci(abs(s["gap"])), FixNoEBShareLy=sci(n["labels"]["B"]["ly_share"]),
+         FixNoEBErr=sci_up(abs(n["labels"]["B"]["ly_share"] - B_ly) / B_ly), FixSplitDErr=sci_up(abs(s["D_ly"] - B_ly) / B_ly))
+(ROOT / "paper/generated/fixture.tex").write_text("% generated by paper/scripts/fixture_subfloor.py; do not edit\n" +
+                                                "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in M.items()))
+for k, v in M.items(): print(k, "=", v)

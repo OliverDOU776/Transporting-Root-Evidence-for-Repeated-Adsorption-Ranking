@@ -24,5 +24,5 @@ fallback costs are counted. Numerical failures propagate rather than becoming
 ranked outputs. Shared ranking and tie handling occur outside this adapter.
 
 For the mathematical contract and evaluation scope, consult the paper included
-in `docs/assets/paper.pdf`. Finite tests do not establish global floating-point
+in `docs/assets/earlier-version.pdf`. Finite tests do not establish global floating-point
 containment or unchanged-upstream performance.

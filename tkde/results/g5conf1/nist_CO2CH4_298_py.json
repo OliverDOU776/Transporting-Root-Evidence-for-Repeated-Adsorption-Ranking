@@ -1,0 +1,2104 @@
+{
+ "src": "nist",
+ "fam": "CO2/CH4",
+ "T": 298,
+ "caps": {
+  "max_rel_U": 2.837391836982447e-13,
+  "max_rel_vU": 1.2992138759828743e-15,
+  "argmax_U": 165,
+  "argmax_vU": 276,
+  "build_sec": 0.303544282913208
+ },
+ "cases": {
+  "w0.05_h0.05_c5_k10": {
+   "window": "w0.05_h0.05_c5",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.05_c5_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:18:00Z",
+   "n_oracle": 4,
+   "n_oracle_res": 4,
+   "n_labels": 4,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.0048770904541015625,
+   "op_stats": {
+    "predicates": 91,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 108,
+    "dropped": 4,
+    "lines": 1,
+    "faces": 2,
+    "labels": 4
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 0.0,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 118,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 12,
+   "crossing_kinds": {
+    "x": 12
+   },
+   "pairs_searched": 135,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:28Z"
+  },
+  "w0.05_h0.05_c5_k50": {
+   "window": "w0.05_h0.05_c5",
+   "k": 50,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.05_c5_k50_tight.json",
+   "oracle_finished": "2026-11-28T03:36:30Z",
+   "n_oracle": 19,
+   "n_oracle_res": 19,
+   "n_labels": 19,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.011895418167114258,
+   "op_stats": {
+    "predicates": 402,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 183,
+    "dropped": 18,
+    "lines": 6,
+    "faces": 9,
+    "labels": 19
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 1.2532169827643294e-16,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 128,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 106,
+   "crossing_kinds": {
+    "x": 106
+   },
+   "pairs_searched": 334,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:28Z"
+  },
+  "w0.05_h0.05_c6_k1": {
+   "window": "w0.05_h0.05_c6",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.05_c6_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:07:18Z",
+   "n_oracle": 1,
+   "n_oracle_res": 1,
+   "n_labels": 1,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.00735783576965332,
+   "op_stats": {
+    "predicates": 45,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 209,
+    "dropped": 2,
+    "lines": 0,
+    "faces": 1,
+    "labels": 1
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": -7.978675820668792e-16,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 115,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 7,
+   "crossing_kinds": {
+    "x": 7
+   },
+   "pairs_searched": 54,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:28Z"
+  },
+  "w0.05_h0.2_c0_k1": {
+   "window": "w0.05_h0.2_c0",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.2_c0_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:07:19Z",
+   "n_oracle": 2,
+   "n_oracle_res": 2,
+   "n_labels": 2,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.02897477149963379,
+   "op_stats": {
+    "predicates": 94,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 562,
+    "dropped": 3,
+    "lines": 1,
+    "faces": 2,
+    "labels": 2
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 5.247985113487631e-16,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 128,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 24,
+   "crossing_kinds": {
+    "x": 24
+   },
+   "pairs_searched": 194,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:28Z"
+  },
+  "w0.05_h0.2_c6_k50": {
+   "window": "w0.05_h0.2_c6",
+   "k": 50,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.2_c6_k50_tight.json",
+   "oracle_finished": "2026-11-28T03:36:37Z",
+   "n_oracle": 91,
+   "n_oracle_res": 91,
+   "n_labels": 91,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.06698131561279297,
+   "op_stats": {
+    "predicates": 3715,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 986,
+    "dropped": 164,
+    "lines": 38,
+    "faces": 82,
+    "labels": 91
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 4.162855275538381e-15,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 881,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 593,
+   "crossing_kinds": {
+    "x": 593
+   },
+   "pairs_searched": 1664,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.05_h0.2_c7_k10": {
+   "window": "w0.05_h0.2_c7",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.2_c7_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:18:02Z",
+   "n_oracle": 13,
+   "n_oracle_res": 13,
+   "n_labels": 13,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.011542797088623047,
+   "op_stats": {
+    "predicates": 364,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 270,
+    "dropped": 16,
+    "lines": 7,
+    "faces": 8,
+    "labels": 13
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 0.0,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 128,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 81,
+   "crossing_kinds": {
+    "x": 81
+   },
+   "pairs_searched": 447,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.05_h0.6_c1_k10": {
+   "window": "w0.05_h0.6_c1",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.6_c1_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:18:15Z",
+   "n_oracle": 5,
+   "n_oracle_res": 5,
+   "n_labels": 5,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.010751962661743164,
+   "op_stats": {
+    "predicates": 180,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 278,
+    "dropped": 8,
+    "lines": 3,
+    "faces": 4,
+    "labels": 5
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 1.0015700934299864e-15,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 146,
+   "crossing_kinds": {
+    "x": 146
+   },
+   "pairs_searched": 1083,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.05_h0.6_c4_k50": {
+   "window": "w0.05_h0.6_c4",
+   "k": 50,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.6_c4_k50_tight.json",
+   "oracle_finished": "2026-11-28T03:37:02Z",
+   "n_oracle": 111,
+   "n_oracle_res": 111,
+   "n_labels": 111,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.0912327766418457,
+   "op_stats": {
+    "predicates": 5119,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1348,
+    "dropped": 226,
+    "lines": 55,
+    "faces": 113,
+    "labels": 111
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 1.141306038278201e-14,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 634,
+   "crossing_kinds": {
+    "x": 634
+   },
+   "pairs_searched": 1936,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.05_h0.6_c7_k1": {
+   "window": "w0.05_h0.6_c7",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.05_h0.6_c7_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:07:23Z",
+   "n_oracle": 3,
+   "n_oracle_res": 3,
+   "n_labels": 3,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.022438764572143555,
+   "op_stats": {
+    "predicates": 137,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 689,
+    "dropped": 4,
+    "lines": 2,
+    "faces": 3,
+    "labels": 3
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 6.254434605867995e-16,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 621,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 360,
+   "crossing_kinds": {
+    "x": 360
+   },
+   "pairs_searched": 1383,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.2_h0.05_c5_k10": {
+   "window": "w0.2_h0.05_c5",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.05_c5_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:18:23Z",
+   "n_oracle": 10,
+   "n_oracle_res": 10,
+   "n_labels": 10,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.015456199645996094,
+   "op_stats": {
+    "predicates": 401,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 397,
+    "dropped": 18,
+    "lines": 8,
+    "faces": 9,
+    "labels": 10
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 2.1290758305976373e-15,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 2071,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 232,
+   "crossing_kinds": {
+    "x": 232
+   },
+   "pairs_searched": 1232,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.2_h0.05_c5_k1": {
+   "window": "w0.2_h0.05_c5",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.05_c5_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:07:31Z",
+   "n_oracle": 2,
+   "n_oracle_res": 2,
+   "n_labels": 2,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.012965202331542969,
+   "op_stats": {
+    "predicates": 92,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 373,
+    "dropped": 3,
+    "lines": 1,
+    "faces": 2,
+    "labels": 2
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 2.4129526080106555e-15,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 2046,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 178,
+   "crossing_kinds": {
+    "x": 178
+   },
+   "pairs_searched": 980,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.2_h0.05_c7_k50": {
+   "window": "w0.2_h0.05_c7",
+   "k": 50,
+   "intractable": true,
+   "reason": "oracle exceeded 1200 s of CPU time",
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.05_c7_k50_tight.json",
+   "oracle_finished": "2026-11-28T03:57:03Z"
+  },
+  "w0.2_h0.2_c2_k50": {
+   "window": "w0.2_h0.2_c2",
+   "k": 50,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.2_c2_k50_tight.json",
+   "oracle_finished": "2026-11-28T04:01:23Z",
+   "n_oracle": 105,
+   "n_oracle_res": 105,
+   "n_labels": 105,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.10202980041503906,
+   "op_stats": {
+    "predicates": 5600,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1455,
+    "dropped": 246,
+    "lines": 66,
+    "faces": 123,
+    "labels": 105
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 2.936942088326558e-14,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 702,
+   "crossing_kinds": {
+    "x": 702
+   },
+   "pairs_searched": 2391,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.2_h0.2_c3_k10": {
+   "window": "w0.2_h0.2_c3",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.2_c3_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:18:29Z",
+   "n_oracle": 9,
+   "n_oracle_res": 9,
+   "n_labels": 9,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.01511383056640625,
+   "op_stats": {
+    "predicates": 317,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 395,
+    "dropped": 14,
+    "lines": 6,
+    "faces": 7,
+    "labels": 9
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": -1.2669485742388376e-15,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 1570,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 225,
+   "crossing_kinds": {
+    "x": 225
+   },
+   "pairs_searched": 1186,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.2_h0.2_c7_k1": {
+   "window": "w0.2_h0.2_c7",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.2_c7_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:07:40Z",
+   "n_oracle": 1,
+   "n_oracle_res": 1,
+   "n_labels": 1,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.014730691909790039,
+   "op_stats": {
+    "predicates": 46,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 443,
+    "dropped": 2,
+    "lines": 0,
+    "faces": 1,
+    "labels": 1
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": -3.1037151980221478e-15,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 2278,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 279,
+   "crossing_kinds": {
+    "x": 279
+   },
+   "pairs_searched": 1434,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:29Z"
+  },
+  "w0.2_h0.6_c0_k10": {
+   "window": "w0.2_h0.6_c0",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.6_c0_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:21:30Z",
+   "n_oracle": 22,
+   "n_oracle_res": 22,
+   "n_labels": 22,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.028181076049804688,
+   "op_stats": {
+    "predicates": 856,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 713,
+    "dropped": 38,
+    "lines": 18,
+    "faces": 19,
+    "labels": 22
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 4.388646641473865e-14,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 601,
+   "crossing_kinds": {
+    "x": 601
+   },
+   "pairs_searched": 2066,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:30Z"
+  },
+  "w0.2_h0.6_c4_k1": {
+   "window": "w0.2_h0.6_c4",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.6_c4_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:07:51Z",
+   "n_oracle": 4,
+   "n_oracle_res": 4,
+   "n_labels": 4,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.026384353637695312,
+   "op_stats": {
+    "predicates": 187,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 793,
+    "dropped": 5,
+    "lines": 3,
+    "faces": 4,
+    "labels": 4
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 3.9154627099144177e-16,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 2201,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 485,
+   "crossing_kinds": {
+    "x": 485
+   },
+   "pairs_searched": 2261,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:30Z"
+  },
+  "w0.2_h0.6_c7_k50": {
+   "window": "w0.2_h0.6_c7",
+   "k": 50,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.2_h0.6_c7_k50_tight.json",
+   "oracle_finished": "2026-11-28T04:03:03Z",
+   "n_oracle": 109,
+   "n_oracle_res": 109,
+   "n_labels": 109,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.10173153877258301,
+   "op_stats": {
+    "predicates": 3246,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1801,
+    "dropped": 144,
+    "lines": 45,
+    "faces": 72,
+    "labels": 109
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 8.043567505014627e-14,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 1225,
+   "crossing_kinds": {
+    "x": 1225
+   },
+   "pairs_searched": 2208,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:30Z"
+  },
+  "w0.6_h0.05_c5_k50": {
+   "window": "w0.6_h0.05_c5",
+   "k": 50,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.05_c5_k50_tight.json",
+   "oracle_finished": "2026-11-28T04:03:39Z",
+   "n_oracle": 182,
+   "n_oracle_res": 182,
+   "n_labels": 182,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.17355823516845703,
+   "op_stats": {
+    "predicates": 6680,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 2948,
+    "dropped": 296,
+    "lines": 88,
+    "faces": 148,
+    "labels": 182
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 5.504942686895916e-14,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 2069,
+   "crossing_kinds": {
+    "x": 2069
+   },
+   "pairs_searched": 3409,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:30Z"
+  },
+  "w0.6_h0.05_c7_k10": {
+   "window": "w0.6_h0.05_c7",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.05_c7_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:34:44Z",
+   "n_oracle": 30,
+   "n_oracle_res": 30,
+   "n_labels": 30,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.04270172119140625,
+   "op_stats": {
+    "predicates": 1121,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1106,
+    "dropped": 50,
+    "lines": 24,
+    "faces": 25,
+    "labels": 30
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 4.2614607223882054e-13,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 946,
+   "crossing_kinds": {
+    "x": 946
+   },
+   "pairs_searched": 3174,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:30Z"
+  },
+  "w0.6_h0.05_c7_k1": {
+   "window": "w0.6_h0.05_c7",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.05_c7_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:16:25Z",
+   "n_oracle": 3,
+   "n_oracle_res": 3,
+   "n_labels": 3,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.03305792808532715,
+   "op_stats": {
+    "predicates": 138,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1030,
+    "dropped": 4,
+    "lines": 2,
+    "faces": 3,
+    "labels": 3
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 2.533128355103825e-13,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 1019,
+   "crossing_kinds": {
+    "x": 1019
+   },
+   "pairs_searched": 3593,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:31Z"
+  },
+  "w0.6_h0.2_c1_k50": {
+   "window": "w0.6_h0.2_c1",
+   "k": 50,
+   "intractable": true,
+   "reason": "oracle exceeded 1200 s of CPU time",
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.2_c1_k50_tight.json",
+   "oracle_finished": "2026-11-28T04:23:39Z"
+  },
+  "w0.6_h0.2_c5_k1": {
+   "window": "w0.6_h0.2_c5",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.2_c5_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:17:15Z",
+   "n_oracle": 3,
+   "n_oracle_res": 3,
+   "n_labels": 3,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.03573465347290039,
+   "op_stats": {
+    "predicates": 140,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1102,
+    "dropped": 4,
+    "lines": 2,
+    "faces": 3,
+    "labels": 3
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 5.227796208743037e-14,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 1060,
+   "crossing_kinds": {
+    "x": 1060
+   },
+   "pairs_searched": 3638,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:31Z"
+  },
+  "w0.6_h0.2_c7_k10": {
+   "window": "w0.6_h0.2_c7",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.2_c7_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:35:07Z",
+   "n_oracle": 20,
+   "n_oracle_res": 20,
+   "n_labels": 20,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.042937278747558594,
+   "op_stats": {
+    "predicates": 771,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1173,
+    "dropped": 34,
+    "lines": 16,
+    "faces": 17,
+    "labels": 20
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": -2.9506259735617316e-14,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 835,
+   "crossing_kinds": {
+    "x": 835
+   },
+   "pairs_searched": 2945,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:31Z"
+  },
+  "w0.6_h0.6_c0_k10": {
+   "window": "w0.6_h0.6_c0",
+   "k": 10,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.6_c0_k10_tight.json",
+   "oracle_finished": "2026-11-28T03:36:28Z",
+   "n_oracle": 43,
+   "n_oracle_res": 43,
+   "n_labels": 43,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.0682227611541748,
+   "op_stats": {
+    "predicates": 1626,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1814,
+    "dropped": 72,
+    "lines": 28,
+    "faces": 36,
+    "labels": 43
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 7.405315515472145e-15,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 1427,
+   "crossing_kinds": {
+    "x": 1427
+   },
+   "pairs_searched": 4079,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:31Z"
+  },
+  "w0.6_h0.6_c3_k50": {
+   "window": "w0.6_h0.6_c3",
+   "k": 50,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.6_c3_k50_tight.json",
+   "oracle_finished": "2026-11-28T04:29:17Z",
+   "n_oracle": 232,
+   "n_oracle_res": 232,
+   "n_labels": 232,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.2621757984161377,
+   "op_stats": {
+    "predicates": 8081,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 4757,
+    "dropped": 358,
+    "lines": 77,
+    "faces": 179,
+    "labels": 232
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": 1.5400513171058918e-13,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 2803,
+   "crossing_kinds": {
+    "x": 2802,
+    "ce": 1
+   },
+   "pairs_searched": 4426,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:32Z"
+  },
+  "w0.6_h0.6_c5_k1": {
+   "window": "w0.6_h0.6_c5",
+   "k": 1,
+   "intractable": false,
+   "oracle_file": "nist_CO2CH4_298_w0.6_h0.6_c5_k1_tight.json",
+   "oracle_finished": "2026-11-28T03:17:59Z",
+   "n_oracle": 4,
+   "n_oracle_res": 4,
+   "n_labels": 4,
+   "missing": [],
+   "extra": [],
+   "below_resolution": [],
+   "witness_fail": [],
+   "n_missing": 0,
+   "n_extra": 0,
+   "n_below": 0,
+   "n_witness_fail": 0,
+   "errors": 0,
+   "op_sec": 0.04226970672607422,
+   "op_stats": {
+    "predicates": 185,
+    "below_zmin": 0,
+    "beyond": 0,
+    "underfill_faces": 0,
+    "tiny_faces": 0,
+    "clipped": 1299,
+    "dropped": 5,
+    "lines": 3,
+    "faces": 4,
+    "labels": 4
+   },
+   "oracle_checks": {
+    "area_sum_rel_err": -2.097061169960787e-14,
+    "consist_viol": 0,
+    "check5b_bad": 0,
+    "check5b_n": 4000,
+    "check5c_bad": 0,
+    "check5c_n": 600,
+    "unresolved": 0,
+    "maxdepth_leaves": 0
+   },
+   "crossings_window": 1173,
+   "crossing_kinds": {
+    "x": 1173
+   },
+   "pairs_searched": 3725,
+   "op_stamp": {
+    "collapse_cpp/cindex.cpp": [
+     "2026-11-28T00:44:55Z",
+     38406
+    ],
+    "collapse_cpp/cindex_cpp.py": [
+     "2026-11-28T00:45:58Z",
+     7741
+    ],
+    "collapse_cpp/libcindex.so": [
+     "2026-11-28T00:52:00Z",
+     139344
+    ],
+    "collapse_cpp/libwop.so": [
+     "2026-11-28T00:52:00Z",
+     88704
+    ],
+    "collapse_cpp/wop.cpp": [
+     "2026-11-28T00:44:55Z",
+     14283
+    ],
+    "collapse_cpp/wop_cpp.py": [
+     "2026-11-28T01:03:49Z",
+     5814
+    ],
+    "collapse/cindex.py": [
+     "2026-11-27T17:50:21Z",
+     16326
+    ],
+    "collapse/wop_core.py": [
+     "2026-11-27T16:08:20Z",
+     6477
+    ]
+   },
+   "compared_utc": "2026-11-28T04:29:32Z"
+  }
+ },
+ "TOTAL": {
+  "cases": 27,
+  "compared": 25,
+  "intractable": [
+   "w0.2_h0.05_c7_k50",
+   "w0.6_h0.2_c1_k50"
+  ],
+  "missing": 0,
+  "witness_fail": 0,
+  "extra": 0,
+  "below_resolution": 0,
+  "errors": 0,
+  "failing_cases": [],
+  "oracle_answers": 1028,
+  "operator_labels": 1028,
+  "caps_max_rel_U": 2.837391836982447e-13,
+  "caps_max_rel_vU": 1.2992138759828743e-15,
+  "operator_stamps": [
+   "{\"collapse/cindex.py\": [\"2026-11-27T17:50:21Z\", 16326], \"collapse/wop_core.py\": [\"2026-11-27T16:08:20Z\", 6477], \"collapse_cpp/cindex.cpp\": [\"2026-11-28T00:44:55Z\", 38406], \"collapse_cpp/cindex_cpp.py\": [\"2026-11-28T00:45:58Z\", 7741], \"collapse_cpp/libcindex.so\": [\"2026-11-28T00:52:00Z\", 139344], \"collapse_cpp/libwop.so\": [\"2026-11-28T00:52:00Z\", 88704], \"collapse_cpp/wop.cpp\": [\"2026-11-28T00:44:55Z\", 14283], \"collapse_cpp/wop_cpp.py\": [\"2026-11-28T01:03:49Z\", 5814]}"
+  ]
+ },
+ "history": [],
+ "updated_utc": "2026-11-28T04:29:32Z"
+}

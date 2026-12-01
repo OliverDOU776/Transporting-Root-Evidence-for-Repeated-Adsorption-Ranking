@@ -13,3 +13,13 @@ dist/
 
 # Intermediate animation keyframes.
 tmp/
+
+# TKDE release (tkde/): ship the eight gate-run logs that paper/scripts/make_checks_macros.py parses;
+# keep local rebuild outputs and downloads out of the repository.
+!tkde/results/window/logs/gates_v11/*.log
+tkde/out/
+tkde/data/raw/
+tkde/data/nist_root/
+tkde/data/processed_nist/nist.json
+tkde/data/processed_nist_multi/nist_multi.json
+tkde/c13/data/nist.json

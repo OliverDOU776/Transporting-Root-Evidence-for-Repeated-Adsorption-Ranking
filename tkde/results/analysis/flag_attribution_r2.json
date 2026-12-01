@@ -1,0 +1,610 @@
+{
+ "nist_CO2H2_298": {
+  "coincident_rows": [
+   16,
+   17,
+   27,
+   28,
+   29,
+   33
+  ],
+  "flagged_queries": 5,
+  "global_full": {
+   "near_tangent": 0,
+   "tie_junction": 0
+  },
+  "global_without": {
+   "near_tangent": 0,
+   "tie_junction": 0
+  },
+  "queries": [
+   {
+    "window": "w0.05_h0.6_c1",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 2,
+    "rebuilt": 2,
+    "without": 0,
+    "without_other": 0,
+    "removed": 3
+   },
+   {
+    "window": "w0.6_h0.05_c0",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 2,
+    "rebuilt": 2,
+    "without": 0,
+    "without_other": 0,
+    "removed": 6
+   },
+   {
+    "window": "w0.6_h0.2_c2",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 2,
+    "rebuilt": 2,
+    "without": 0,
+    "without_other": 0,
+    "removed": 6
+   },
+   {
+    "window": "w0.6_h0.2_c5",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 2,
+    "rebuilt": 2,
+    "without": 0,
+    "without_other": 0,
+    "removed": 3
+   },
+   {
+    "window": "w0.6_h0.6_c1",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 2,
+    "rebuilt": 2,
+    "without": 0,
+    "without_other": 0,
+    "removed": 5
+   }
+  ],
+  "summary": {
+   "reproduced": 5,
+   "zero_without": 5
+  }
+ },
+ "nistm_CH4H2_298": {
+  "coincident_rows": [
+   1,
+   9,
+   10,
+   11
+  ],
+  "flagged_queries": 51,
+  "global_full": {
+   "near_tangent": 0,
+   "tie_junction": 4
+  },
+  "global_without": {
+   "near_tangent": 0,
+   "tie_junction": 0
+  },
+  "queries": [
+   {
+    "window": "w0.05_h0.05_c2",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.05_c4",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.05_c6",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.2_c3",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 3
+   },
+   {
+    "window": "w0.05_h0.2_c4",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 3
+   },
+   {
+    "window": "w0.05_h0.2_c5",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.2_c6",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.6_c0",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.6_c1",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.6_c3",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.6_c5",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.05_h0.6_c6",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 3
+   },
+   {
+    "window": "w0.05_h0.6_c7",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 3
+   },
+   {
+    "window": "w0.2_h0.05_c0",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.05_c1",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.05_c3",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.2_c0",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.2_c3",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.2_c4",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.2_c5",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.2_c6",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.6_c1",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.6_c2",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.6_c3",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 1,
+    "rebuilt": 1,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.6_c4",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.6_c6",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.2_h0.6_c7",
+    "k": 50,
+    "Gc": 8,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.05_c0",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.05_c1",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.05_c2",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 6,
+    "rebuilt": 6,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.05_c3",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.05_c4",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.05_c5",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.05_c6",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.05_c7",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.2_c0",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.2_c1",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.2_c2",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.2_c3",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.2_c4",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.2_c5",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 3,
+    "rebuilt": 3,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.2_c6",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.2_c7",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.6_c0",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.6_c1",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.6_c2",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.6_c3",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.6_c4",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.6_c5",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 5,
+    "rebuilt": 5,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.6_c6",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   },
+   {
+    "window": "w0.6_h0.6_c7",
+    "k": 50,
+    "Gc": 32,
+    "recorded": 4,
+    "rebuilt": 4,
+    "without": 0,
+    "without_other": 0,
+    "removed": 4
+   }
+  ],
+  "summary": {
+   "reproduced": 51,
+   "zero_without": 51
+  }
+ }
+}

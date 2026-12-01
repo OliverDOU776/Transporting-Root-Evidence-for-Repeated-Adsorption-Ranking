@@ -1,0 +1,3 @@
+current {"cases": 426, "failing": 0, "missing": 0, "witness_fail": 0}
+control_v2_firstz {"cases": 426, "failing": 192, "missing": 96, "witness_fail": 176}
+wrote results/window/gates_v11/cpp_hazard.json

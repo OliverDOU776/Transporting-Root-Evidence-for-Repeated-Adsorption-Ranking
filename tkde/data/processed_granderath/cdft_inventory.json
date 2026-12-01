@@ -1,0 +1,31 @@
+{
+  "curated_curves": 10028,
+  "pairs": 4616,
+  "exclusions": {
+    "name_pattern": 1,
+    "too_few_points_methane": 227,
+    "too_few_points_nitrogen": 138
+  },
+  "nonmonotone_curves": 44,
+  "CH4_points_p10_p50_p90": [
+    18.0,
+    37.0,
+    82.0
+  ],
+  "N2_points_p10_p50_p90": [
+    28.0,
+    47.0,
+    100.0
+  ],
+  "CH4_pmin_bar_p50": 0.04715780049995737,
+  "N2_pmin_bar_p50": 0.10714135593650506,
+  "CH4_pmax_bar_p10_p50": [
+    42.10024593743159,
+    163.6699827130999
+  ],
+  "N2_pmax_bar_p10_p50": [
+    273.6412813757587,
+    805.2123299028931
+  ],
+  "output_sha256": "bb9423d516f2aa0d2cd6729903476f9abb818bb9ba73b890c9a09b4acc84d6cf"
+}
