@@ -53,7 +53,7 @@ The theory covers binary mixtures under one-sided table support: the partition i
 
 ## Code and data
 
-The folder [`tkde/`](tkde/) holds the C++ index and window operator sources, the Python experiment code, the processed cDFT pool, the scripts that rebuild the NIST pools from their public source, the result records, and the scripts that regenerate every number and figure in the paper; [`tkde/README.md`](tkde/README.md) gives the commands.
+The folder [`tkde/`](tkde/) holds the C++ index and window operator sources, the Python experiment code, the processed cDFT pool, the scripts that rebuild the NIST pools from their public source, the result records, and the scripts that regenerate the paper's numbers and figures; [`tkde/README.md`](tkde/README.md) gives the commands.
 
 ```bash
 git clone https://github.com/OliverDOU776/Transporting-Root-Evidence-for-Repeated-Adsorption-Ranking.git
