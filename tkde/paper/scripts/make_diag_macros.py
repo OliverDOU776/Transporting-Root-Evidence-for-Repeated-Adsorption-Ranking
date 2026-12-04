@@ -1,4 +1,4 @@
-"""Macros for the post hoc diagnostics added after the tkde_r2 cold reviews (PLAN 2026-12-01), written to generated/diag.tex.
+"""Macros for the post hoc diagnostics (PLAN 2026-12-01), written to generated/diag.tex.
 Reads (read only): results/analysis/fixture_subfloor_plans_v2.json (both plans on the sub-floor fixture),
 results/analysis/coincident_order_plans_r2b.json (identifier order of coincident rows in every stored prefix),
 results/analysis/flag_attribution_r2.json (per-window contact flags removed with the coincident rows),

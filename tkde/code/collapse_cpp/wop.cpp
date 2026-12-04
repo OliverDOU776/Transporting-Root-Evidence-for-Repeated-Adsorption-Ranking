@@ -6,7 +6,7 @@
 // dA_(lnP,y) = dA_f / (f1 + f2)^2, so the area of a polygon is |sum over edges of -dy * ln(s1/s0)/(s1 - s0)| with s = x + y.
 // Labels, witnesses and stats are unchanged from v3 (wop_v3_noarea.cpp); wop_run = wop_run2 with want_area = 0.
 // With want_area >= 1 also (wop_extra, 8 doubles): ambiguous support tests (a line whose vertex residuals change sign beyond
-// 1e-14 but stay within eps on one side, so the face is NOT split: resolution-limited, GPT r6), their face area (ln P, y);
+// 1e-14 but stay within eps on one side, so the face is NOT split: resolution-limited), their face area (ln P, y);
 // area of pieces dropped by the area filter; area of tiny faces; faces with >= 2 distinct labels, their area, the number of
 // labels occurring in such faces (cutoff-driven changes under fixed support signs); number of emitted pieces.
 // With want_area == 2 the pieces themselves (f-space polygons with their label index) are kept (wop_polys). Build:

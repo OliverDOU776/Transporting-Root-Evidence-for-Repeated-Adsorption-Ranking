@@ -1,4 +1,4 @@
-"""Floating-point filter probe on inputs beyond the 13 real pools (2026-11-27, before the freeze; advisor): synthetic scaling
+"""Floating-point filter probe on inputs beyond the 13 real pools (2026-11-27, before the freeze): synthetic scaling
 pools (scaling.synth, seed + N, as scaling.py) and Antoine one-sided rosters (antoine_stress.py filters on a throwaway window
 design). With a FILT_DIAG build of the installed source: the largest |binary64 D - binary128 D| over every curve comparison of
 the build, its argument, the |D| decade histogram and the largest |double-double D - binary128 D|; plus near_tangent,

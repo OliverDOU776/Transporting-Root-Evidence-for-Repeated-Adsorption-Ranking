@@ -1,4 +1,4 @@
-"""Macros for the implemented numerical contract (generated/contract.tex), post hoc after the tkde_r1 cold reviews (PLAN 2026-12-01).
+"""Macros for the implemented numerical contract (generated/contract.tex), post hoc (PLAN 2026-12-01).
 Reads (read only) the confirmatory window records results/window/wcmp_conf1_*.jsonl (all 13 pools, every window and k) and the
 2D-oracle files results/g5conf1/oracle/*.json. Nothing is re-run.
 Facts:

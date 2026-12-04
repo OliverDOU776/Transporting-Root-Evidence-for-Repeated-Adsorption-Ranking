@@ -231,7 +231,7 @@ def dext(P, idx, s, zlo, zhi):
     gq[ok] = P.fq(A[rows[ok]], flat[ok]) - P.fq(B[rows[ok]], s * flat[ok]); gq = gq.reshape(n, m)
     z0, z1, g0, g1 = pts[:, :-1], pts[:, 1:], gq[:, :-1], gq[:, 1:]
     with np.errstate(invalid="ignore", divide="ignore"):
-        # sign change OR exact zero at a merged knot (pattern +,0,- found by GPT r3); g0 == g1 == 0 is a plateau (D constant)
+        # sign change OR exact zero at a merged knot (pattern +,0,-); g0 == g1 == 0 is a plateau (D constant)
         cross = np.isfinite(z0) & np.isfinite(z1) & (g0 * g1 <= 0) & (g0 != g1); zz = np.where(cross, z0 + (z1 - z0) * g0 / (g0 - g1), np.nan)
     cand = np.concatenate([np.full((n, 1), zlo), hi[:, None], zz], 1); cand = np.where(fin[:, None], cand, np.nan)
     r2 = np.repeat(np.arange(n), cand.shape[1]); cf = cand.ravel(); okc = np.isfinite(cf); dv = np.full(cf.shape, np.nan)

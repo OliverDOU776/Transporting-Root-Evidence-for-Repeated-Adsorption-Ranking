@@ -5,7 +5,7 @@
             call; sound since roots are monotone in f1, f2 and support is down-closed), certified sweep at K = k on the
             shortlist, same operator; labels must equal the exact labels; time = shortlist + engine call + build + operator.
   ilat_n  : lattice of n x n index point queries (1 us class) in (log P, y), n in NL; underfill points get the roster from
-            the R_k support test (GPT r5 Theorem 2).
+            the R_k support test.
   elat_n  : lattice of exact engine solves (the status quo), n in NE.
   adapt_D : adaptive corner+centre quadtree on index points to depth D (stop when the 5 probes of a cell agree).
   centre  : one index point query at the window centre.
@@ -135,7 +135,7 @@ def adaptive_budget(ip, w, k, budget):
 
 
 def time_matched_n(ip, w, k, t_op, t257):
-    """deterministic time matching (advisor 2026-11-27: a walk on noisy timings only moves n* down): c = per-point core cost of
+    """deterministic time matching (2026-11-27: a walk on noisy timings only moves n* down): c = per-point core cost of
     the same window's 257^2 lattice (median of REPS, measured in the ilat loop), n* = max(2, floor(sqrt(t_op / c)));
     returns n*, its labels and its measured core seconds."""
     c = t257 / 257 ** 2; n = max(2, int(np.floor(np.sqrt(t_op / max(c, 1e-15)))))
@@ -144,7 +144,7 @@ def time_matched_n(ip, w, k, t_op, t257):
 
 
 def t2_ablation(cx, Q, k):
-    """E10 (Gemini r6, descriptive, untimed): support lines crossing the window and faces of their arrangement inside it
+    """E10 (descriptive, untimed): support lines crossing the window and faces of their arrangement inside it
     (1 + s + interior pairwise intersections; general position) for the R_k lines the operator cuts by, versus for every row
     supported somewhere in the window (what an operator without T2 would have to cut by)."""
     V = np.array(Q, float); U, vU = np.asarray(cx.U, float), np.asarray(cx.vU, float)
@@ -168,7 +168,7 @@ def t2_ablation(cx, Q, k):
 
 
 def support_only(Pl, cx, e, w, k, n=129):
-    """Support-only (frozen-cutoff) model, a descriptive decomposition (GPT r5 risk 4): freeze the cutoff at the window centre's
+    """Support-only (frozen-cutoff) model, a descriptive decomposition: freeze the cutoff at the window centre's
     z_c = z_k(centre) and let answers change only through support. At each lattice point: supported rows with U_j < z_c win (if
     more than k, the k with the largest caps), the rest are filled from supported rows alive at z_c by v_j(z_c) descending, then
     id. Labels found on the n x n lattice are compared with the exact answer sets; exact sets it misses are crossing-driven."""
@@ -203,7 +203,7 @@ def sweep(Pl, cx, e, w, Q, k, Gc=128):
     out = set()
     for l in lab:
         out.add(("UNDERFILL",) + tuple(sorted(sl[list(l[1:])].tolist())) if l and l[0] == "UNDERFILL" else tuple(sorted(sl[list(l)].tolist())))
-    # the sub-index G3 counters are recorded (advisor 2026-11-28: a guarded or unresolved comparator build must not pass silently)
+    # the sub-index G3 counters are recorded (2026-11-28: a guarded or unresolved comparator build must not pass silently)
     sub._keep = None
     return out, t_pre + sub.build_seconds + st["us_core"] * 1e-6, dict(shortlist=int(len(sl)), zmin=zmin, zmax=zmax, T=float(T),
                                                                         build=sub.build_seconds, events=len(sub.B), pre=t_pre,

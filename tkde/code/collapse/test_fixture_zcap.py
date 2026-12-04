@@ -1,4 +1,4 @@
-"""Fixture Z (Gemini r6, 2026-11-27): a relevant cap placed exactly on a coarse-cell boundary zc[c] of the C++ index build.
+"""Fixture Z (2026-11-27): a relevant cap placed exactly on a coarse-cell boundary zc[c] of the C++ index build.
 Claim under test: cell c re-inserts the dead row q (pool / ordered use U >= z0), so the event list at B[m] = U_q still holds q while
 the operator counts q as short at B[m] (supU <= B[m]): q is counted twice and the slab search can stop at B[m].
 Rows (Henry tables, v_j(z) = s_j z): row 0 v = 100 z, cap U0 = zc[7] (1 + n 2^-52), n in -3..3; row 1 v = 0.2 z, cap 9;

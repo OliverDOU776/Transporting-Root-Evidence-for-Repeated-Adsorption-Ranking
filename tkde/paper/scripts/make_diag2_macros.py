@@ -1,4 +1,4 @@
-"""Macros for the W9c consistency repairs (PLAN 2026-12-01, after the discuss/r14_consistency read), written to generated/diag2.tex.
+"""Macros for the consistency repairs (PLAN 2026-12-01), written to generated/diag2.tex.
 Reads (read only): results/analysis/conf1_cells.json (per-pool cells, written by make_result_macros.py) and
 results/window/v7j/filter_probe.json (binary64 vs binary128 comparison errors, as in make_filter_macros.py).
   PlanUnequalAll   label-set differences between the global-index operator and the per-window plan over ALL adsorption

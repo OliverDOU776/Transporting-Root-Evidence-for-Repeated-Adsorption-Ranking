@@ -1,4 +1,4 @@
-"""Per-plan status record for the per-window plan (post hoc after tkde_r3, PLAN 2026-12-01): the confirmatory sweep() record keeps
+"""Per-plan status record for the per-window plan (post hoc, PLAN 2026-12-01): the confirmatory sweep() record keeps
 only its contact/unresolved counters, not its own coverage, ambiguous count, closure gap g or piece-floor share D(Q). For every
 confirmatory window record (results/window/wcmp_conf1_*.jsonl) this re-runs window_cmp.sweep's body verbatim (copied below; code/
 is imported read only) at the RECORDED G_c and records the operator status of the per-window sub-index: below_zmin, beyond,

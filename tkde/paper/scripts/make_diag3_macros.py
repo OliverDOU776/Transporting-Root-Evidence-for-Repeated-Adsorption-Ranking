@@ -1,4 +1,4 @@
-"""Macros for the W10 repairs (PLAN 2026-12-01, after the tkde_r3 cold reviews and the calibration anchors), written to
+"""Macros for post hoc repairs (PLAN 2026-12-01, with the calibration anchors), written to
 generated/diag3.tex. Reads (read only): results/window/wcmp_conf1_*.jsonl (frozen confirmatory records),
 results/analysis/conf1_cells.json (pool roles), results/analysis/plan_status_r3.jsonl (read-only per-window plan rerun,
 scripts/diag_plan_status.py), results/g5conf1/oracle/*_tight.json (independent oracle).

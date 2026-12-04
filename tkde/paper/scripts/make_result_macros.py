@@ -125,7 +125,7 @@ def load():
                 sys.exit(f"{tag} k={k}: {len(S)} windows, expected {NWIN}")
             if S:
                 pool["cells"][k] = cell(head, S) | dict(complete=len(S) == NWIN)
-                # 2026-12-01 (tkde_r1 reviews, PLAN): the table's q* is the median over random window orders under the
+                # 2026-12-01 (PLAN): the table's q* is the median over random window orders under the
                 # deployable per-window rule (fixed G_c = 32, shortlist step charged; paper/scripts/make_timing_macros.py)
                 tc = RES.parent / "analysis/timing_cells.json"
                 if tc.exists():

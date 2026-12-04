@@ -1,4 +1,4 @@
-"""Post hoc re-timing v2 (PLAN 2026-12-01, after the tkde_r1 reviews; supersedes retime_sweep_gc.py, whose pre-step time came from
+"""Post hoc re-timing v2 (PLAN 2026-12-01; supersedes retime_sweep_gc.py, whose pre-step time came from
 the first repeat while the total was a median of repeats). For every (window, k) of a stored run, in ONE session on one pinned
 core: the global window operator (REPS repeats, thread CPU, operator core time as in the original runs) and the index-free
 per-window plan at each coarse-cell count G_c in {8, 32, 128} (REPS repeats each). Every repeat stores its components

@@ -1,4 +1,4 @@
-"""Exact window operator core (engine-free), version 3 (after the GPT r5 and Gemini r5 audits).
+"""Exact window operator core (engine-free), version 3.
 
 Input: index idx (B, LS, VS = values at B[m], VSR = values of the LS[m] rows at B[m+1], U, a1, a2, R, Rrank), a convex window
 polygon Q of feeds (f1, f2), k <= K. Output: the generic answers (top-k sets on regions of positive area) and an interior
@@ -7,7 +7,7 @@ witness feed for each.
 1. Faces = cells of the support lines of R_k (rows of rank <= k at their inclusive cap) that cross Q. Lines with bitwise-equal
    normals (duplicated rows) are cut once; a vertex within eps of a line counts as on it. Each face fixes the support
    pattern of R_k.
-2. Underfill (GPT r5 Theorem 2): a face with fewer than k pattern-supported R_k rows is underfill everywhere; roster = those rows.
+2. Underfill: a face with fewer than k pattern-supported R_k rows is underfill everywhere; roster = those rows.
 3. Otherwise, on slab m (B[m], B[m+1]) the rank r = k - #(pattern-supported R_k rows with U <= B[m]) and the row x = the r-th
    row of LS[m] that is not pattern-unsupported are constant, and z_k lies in the slab exactly on the OPEN strip
        f1/B[m] + f2/v_x(B[m]) > 1      and      f1/B[m+1] + f2/v_x(B[m+1]) < 1.
@@ -15,7 +15,7 @@ witness feed for each.
    the window, and the clipped polygon's centroid (strictly interior) is its witness. Candidate slabs come from vertex binary
    searches (z_k is quasi-linear on the face, so its extremes are at vertices), widened by one slab on each side.
    Skipping pattern-unsupported rows changes nothing in exact arithmetic (such a row fails the level test below its cap, and
-   so does every row below it) but keeps the predicate monotone at vertices within rounding of a support line (Gemini r5).
+   so does every row below it) but keeps the predicate monotone at vertices within rounding of a support line.
 """
 import numpy as np
 

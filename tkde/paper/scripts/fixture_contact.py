@@ -1,4 +1,4 @@
-"""Post hoc fixture (PLAN 2026-12-01, after tkde_r2: referees asked to trace the centred-square silent-tie example of Section S1 through
+"""Post hoc fixture (PLAN 2026-12-01: traces the centred-square silent-tie example of Section S1 through
 the prototype). Two rows at k = 1 with caps 2: row 1 (smaller identifier) has a four-knot adsorbing-gas table and a linear (q = p)
 weak-gas table, so v_1(z) = Pi_a(z); row 2 has identical linear tables, so v_2(z) = z in closed form. The knot value x of row 1 is
 tuned by bisection so that Pi_a(1) - 1 = delta (delta = 0: v_1 touches v_2 from below at z = 1 to binary64 rounding; delta = +1e-9:

@@ -1,4 +1,4 @@
-"""Post hoc check (PLAN 2026-12-01, after tkde_r2; raised by gemini-4-carbon-high): inside an exact coincidence interval of two rows
+"""Post hoc check (PLAN 2026-12-01): inside an exact coincidence interval of two rows
 (identical first segments v_j(z) = r_j z, from NIST records whose pure-gas tables share a first point) the per-window plan's stored
 prefixes must keep identifier order. For every design window, k in (1, 10, 50) and G_c in (8, 32, 128) on the six pools with such
 pairs, rebuilds window_cmp.sweep's sub-index exactly (shortlist, T, z range) and checks every slab that starts inside a pair's

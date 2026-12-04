@@ -1,7 +1,7 @@
 """CollapseIndex (EXPLORATORY prototype, 2026-11-27): in-domain <=K-level of the query-independent curves v_j(z) = p_b(H_a(z))
 on (0, U_j] (one-sided support), relevant caps, and an exact point top-k by binary search over level events.
 
-Theory (notes/PLAN.md, discuss/r4): Z_j(f) <= w  <=>  f1/w + f2/v_j(w) <= 1 for w <= U_j; supported iff a_j . f <= 1 with
+Theory (notes/PLAN.md): Z_j(f) <= w  <=>  f1/w + f2/v_j(w) <= 1 for w <= U_j; supported iff a_j . f <= 1 with
 a_j = (1/U_j, 1/v_j(U_j)). Top_k(f) = {long rows passing at z_k} U {short rows (U_j < z_k) supported}. Only caps at rank <= K
 among rows alive at the cap can matter (support-boundary pruning). count_R(w) = #relevant caps <= w supported +
 #alive rows passing at w is < k below z_k(f) and >= k from z_k(f) on, so a binary search over event abscissae locates the slab.
@@ -30,7 +30,7 @@ class CollapseIndex:
             for c, z in enumerate(zc):
                 al = np.flatnonzero(U >= z); Vc[al, c] = prov.v(al, z); self.evals += len(al)
             for c in range(coarse):
-                z0, z1 = zc[c], zc[c + 1]; thr = np.flatnonzero(U >= z1); part = np.flatnonzero(U > z0)  # strict (fixture Z, Gemini r6)
+                z0, z1 = zc[c], zc[c + 1]; thr = np.flatnonzero(U >= z1); part = np.flatnonzero(U > z0)  # strict (fixture Z)
                 lb = Vc[thr, c]; tau = np.sort(lb)[::-1][L - 1] if len(thr) >= L else -np.inf
                 ub = np.where(U[part] >= z1, Vc[part, c + 1], self.vU[part]); pool = part[ub >= tau]
                 cells.append((z0, z1, pool, G)); self.pool_sizes.append(len(pool))
@@ -69,7 +69,7 @@ class CollapseIndex:
         self.VSR = [prov.v(LS[m], np.full(len(LS[m]), B[m + 1])) if m + 1 < len(B) and len(LS[m]) else np.array([]) for m in range(len(B))]
 
     def exact_ranks(self):
-        """GPT r5: rank of each row AT ITS INCLUSIVE CAP among rows alive there (U_i >= U_j), by v at U_j then id. Candidates =
+        """Rank of each row AT ITS INCLUSIVE CAP among rows alive there (U_i >= U_j), by v at U_j then id. Candidates =
         rows appearing in any stored list (others have rank > L at every z they are alive, so also at their cap)."""
         U = self.U; cand = np.unique(np.concatenate([l for l in self.LS if len(l)])) if len(self.LS) else np.array([], int)
         ranks = {}
@@ -155,7 +155,7 @@ class CollapseIndex:
             if U[j] <= b: heapq.heappush(ev, (U[j], seq, "d", int(j), -1)); seq += 1
         out = []; prev_top = order[:L]
         while ev:
-            z = ev[0][0]; rounds = 0; zrec = z  # cascade recorded at its LAST event (Gemini r5 bug 1): deaths in it satisfy U <= B
+            z = ev[0][0]; rounds = 0; zrec = z  # cascade recorded at its LAST event: deaths in it satisfy U <= B
             # apply every event within 4 tol of z, INCLUDING events created by these swaps (cascades through tied or
             # identical rows), before recording: slabs narrower than tol are not recorded (they are tie lines, not regions)
             while ev and ev[0][0] <= z * (1 + 4 * tol):

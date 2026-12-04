@@ -363,7 +363,7 @@ template <class CV> struct IndexT : IndexBase {
   }
   void kinetic(double a, double b, const std::vector<int64_t>& pool) {
     std::vector<int64_t> al; std::vector<double> va;
-    for (int64_t j : pool) if (U[j] > a) { al.push_back(j); va.push_back(v(j, a)); }  // alive on (a, b]: strict (fixture Z, Gemini r6)
+    for (int64_t j : pool) if (U[j] > a) { al.push_back(j); va.push_back(v(j, a)); }  // alive on (a, b]: strict (fixture Z)
     std::vector<double> lbs; for (size_t t = 0; t < al.size(); ++t) if (U[al[t]] >= b) lbs.push_back(va[t]);
     double tau = -INF;
     if (int64_t(lbs.size()) >= L) { std::nth_element(lbs.begin(), lbs.begin() + (L - 1), lbs.end(), std::greater<double>()); tau = lbs[L - 1]; }
@@ -384,7 +384,7 @@ template <class CV> struct IndexT : IndexBase {
     // termination guard (v7j): crossings of pairs at sign flips of rounding noise could otherwise advance z by ~tol per event
     int64_t nswap = 0; const int64_t swapmax = 1000000 + 50 * int64_t(order.size()) * int64_t(order.size());
     while (!ev.empty()) {
-      double z = ev.top().z, zrec = z; int64_t rounds = 0;  // cascade recorded at its LAST event (Gemini r5 bug 1)
+      double z = ev.top().z, zrec = z; int64_t rounds = 0;  // cascade recorded at its LAST event
       while (!ev.empty() && ev.top().z <= z * (1 + 4 * tol)) {
         if (++rounds > 50 * (int64_t(order.size()) + 1)) { ++unresolved; break; }
         std::vector<Ev> batch;

@@ -5,7 +5,7 @@ one interior point per face (per-row bisection roots). Generic answers = answers
 Checks: missing = oracle generic answers not among operator labels (completeness); extra = labels not attained on any face;
 each extra label is tested at its witness feed with the brute oracle (attained on a lower-dimensional set or wrong).
 Cases: random oscillating pools (shared caps, duplicates, some reverse-selective rows) x random windows, plus a constructed
-Gemini r4 crack-2 case (short a-capped winner loses support at P = P1 and hands off to a reverse-selective survivor).
+hand-off case (short a-capped winner loses support at P = P1 and hands off to a reverse-selective survivor).
 Usage: test_window_tiny.py <npools> <nwin> <build: dense|kinetic>"""
 import json, sys, time
 from pathlib import Path
@@ -96,7 +96,7 @@ if __name__ == "__main__":
     for (P0, P1, y0, y1) in [(0.5, 2.0, 0.05, 0.9), (0.3, 1.5, 0.2, 0.95), (1.0, 4.0, 0.01, 0.6)]:
         for k in (1, 2):
             r = check(pv, idx, quad(P0, P1, y0, y1), k, ties); r.update(case="constructed", window=[P0, P1, y0, y1]); res.append(r); print(json.dumps(r), flush=True)
-    # GPT r5 fixture: v0 = z^2, v1 = z, caps 4, k 1, window P [1, 2], y [1/4, 3/4]; only answer {0} (the {1} slab touches P = 1 only)
+    # fixture: v0 = z^2, v1 = z, caps 4, k 1, window P [1, 2], y [1/4, 3/4]; only answer {0} (the {1} slab touches P = 1 only)
     def vpow(p, z):
         p = np.atleast_2d(p); return p[:, 0] * np.power(z, p[:, 1])
     def dpow(p, z0, z1):

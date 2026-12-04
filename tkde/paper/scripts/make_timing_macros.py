@@ -1,5 +1,5 @@
 """Per-window plan timing under a deployable rule and break-even sensitivity (generated/timing.tex, results/analysis/
-timing_cells.json), post hoc after the tkde_r1 reviews (PLAN 2026-12-01). Reads (read only) the re-timing v2 records
+timing_cells.json), post hoc (PLAN 2026-12-01). Reads (read only) the re-timing v2 records
 results/window/retime2_conf1_*.jsonl (paper/scripts/retime2_sweep.py: one session per pool, per-repeat components) and, for the
 index-free 33 x 33 grid and the global build time, the confirmatory records results/window/wcmp_conf1_*.jsonl.
 Conventions for the per-window plan on one (window, k), each a median over the 3 repeats of a per-repeat sum:

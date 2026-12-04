@@ -189,7 +189,7 @@ template <class CV> struct IndexT : IndexBase {
     for (int64_t j : rows) if (U[j] <= b) ev.push({U[j], seq++, 0, j, -1});
     std::vector<int64_t> prev(order.begin(), order.begin() + std::min<size_t>(L, order.size()));
     while (!ev.empty()) {
-      double z = ev.top().z, zrec = z; int64_t rounds = 0;  // cascade recorded at its LAST event (Gemini r5 bug 1)
+      double z = ev.top().z, zrec = z; int64_t rounds = 0;  // cascade recorded at its LAST event
       while (!ev.empty() && ev.top().z <= z * (1 + 4 * tol)) {
         if (++rounds > 50 * (int64_t(order.size()) + 1)) { ++unresolved; break; }
         std::vector<Ev> batch;

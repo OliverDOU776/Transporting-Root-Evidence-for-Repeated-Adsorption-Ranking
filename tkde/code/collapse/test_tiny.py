@@ -1,6 +1,6 @@
 """Regression + randomized exactness tests of CollapseIndex.point against an independent per-row bisection oracle.
 Rows: v(z) = s z exp(amp sin(freq ln z + ph)) (increasing when amp*freq < 1; oscillating selectivity -> repeated crossings).
-Constructed cases: GPT r4 equal-z_2 counterexample, Gemini r4 short-winner window, shared caps, duplicated rows (exact ties),
+Constructed cases: equal-z_2 counterexample, short-winner window, shared caps, duplicated rows (exact ties),
 underfill. Usage: test_tiny.py"""
 import json, sys
 from pathlib import Path
@@ -17,11 +17,11 @@ def henry(svals, caps):
 
 
 res = {}
-# (a) GPT counterexample
+# (a) equal-z_2 counterexample
 pa = henry([4, 2, 1.5], [1.25, 100, 100]); ia = CollapseIndex(pa, K=3, zmin=1e-6, zmax=1e3, G=2001)
 ga = [ia.point(0.25, 3.5, 2)[0], ia.point(1.5, 0.75, 2)[0]]
 res["gpt_equal_z2"] = dict(got=[sorted(g) if g else None for g in ga], want=[[0, 1], [1, 2]], ok=[sorted(ga[0] or []) == [0, 1], sorted(ga[1] or []) == [1, 2]])
-# (b) Gemini short winner: row0 sigma=100 on (0, 0.5]; rows 1, 2 sigma 2, 1.5; window P in [1,2], y in [0.1, 0.2]
+# (b) short winner: row0 sigma=100 on (0, 0.5]; rows 1, 2 sigma 2, 1.5; window P in [1,2], y in [0.1, 0.2]
 pb = henry([100, 2, 1.5], [0.5, 100, 100]); ib = CollapseIndex(pb, K=3, zmin=1e-6, zmax=1e3, G=2001); okb = 0; nb = 0
 for P in np.linspace(1, 2, 7):
     for y in np.linspace(0.1, 0.2, 7):

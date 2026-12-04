@@ -1,5 +1,5 @@
 """Numeric check (50-digit mpmath) of the strictly increasing piecewise-linear construction that replaces the trapezoid bump in
-Section S2.2 (Proposition 6.2), after the tkde_r1 reviews (app B4; PLAN 2026-12-01). Construction (GPT-6.2 discussion r9_rev1):
+Section S2.2 (Proposition 6.2; PLAN 2026-12-01). Construction:
   M = floor(1 / (2 eps)), h = 1 / M, eta = h^2 / 16384, c = 1 - eta; strip J_r = [a, b] = [1 + (r - 1) h, 1 + r h];
   unit tents T+ on [a + h/16, a + h/8] and T- on [b - h/8, b - h/16] (peaks at midpoints), I_pm = int T_pm(p) / p dp,
   d(p) = 3 eta (T+(p) / I+ - T-(p) / I-);  q_b(p) = p,  q_a(p) = c p + d(p);  v(z) = H_b^{-1}(H_a(z)) = c z + beta(z),

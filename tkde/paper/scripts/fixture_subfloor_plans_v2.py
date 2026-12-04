@@ -1,5 +1,5 @@
-"""Both execution plans on the sub-floor split-piece fixture (post hoc after the tkde_r2 cold reviews, PLAN 2026-12-01: four referees
-asked whether the global-index operator and the per-window plan return different labels on this input). Rows and window as in
+"""Both execution plans on the sub-floor split-piece fixture (post hoc, PLAN 2026-12-01: checks
+whether the global-index operator and the per-window plan return different labels on this input). Rows and window as in
 fixture_subfloor.py (functions copied verbatim below, not imported). The per-window plan is code/collapse/window_cmp.sweep at the main-text setting
 (fixed G_c = 32), read only. Writes results/analysis/fixture_subfloor_plans_v2.json (refuses to overwrite); v2 adds each plan's discarded share D, closure gap g and status counters.
 Usage: python3 -B fixture_subfloor_plans.py"""

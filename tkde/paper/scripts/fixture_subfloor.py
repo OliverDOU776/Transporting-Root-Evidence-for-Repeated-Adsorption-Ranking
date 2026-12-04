@@ -1,4 +1,4 @@
-"""Analytic fixture requested by four tkde_r1 referees (r1, r2, geo, app "most informative missing test"; PLAN 2026-12-01): one
+"""Analytic fixture (PLAN 2026-12-01): one
 label whose winning region is split into two pieces, each below the prototype's piece floor (1e-12 area(Q), feed space) while
 their sum is above it. Runs the frozen prototype (code/collapse_cpp, read-only imports) and reports what it returns and what its
 status record says.

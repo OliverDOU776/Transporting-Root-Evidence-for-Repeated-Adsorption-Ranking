@@ -1,4 +1,4 @@
-"""Post hoc (after the tkde_r4 cold reviews, PLAN 2026-12-01): paired CPU-time ratio of the equal-probe-budget adaptive quadtree to the
+"""Post hoc (PLAN 2026-12-01): paired CPU-time ratio of the equal-probe-budget adaptive quadtree to the
 operator, read from the frozen conf1 records (no new runs). adapt_tm.seconds = summed C++ label-probe thread CPU time of the quadtree
 (code/collapse/window_cmp.py adaptive_budget: Python queue management and caching are not timed), operator time = exact.us.
 Writes generated/diag4.tex (refuses to overwrite).

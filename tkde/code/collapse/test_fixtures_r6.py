@@ -1,9 +1,9 @@
-"""Fixtures from discussion round 6 (GPT r6 Q1) for the window operator v4 (exact areas, resolution flags).
-F1 narrow-window tolerance (GPT r6 T3): one row v = z, U = 2 (Henry tables), k = 1, window y in [0.4, 0.6], P in
+"""Fixture set r6 for the window operator v4 (exact areas, resolution flags).
+F1 narrow-window tolerance: one row v = z, U = 2 (Henry tables), k = 1, window y in [0.4, 0.6], P in
    [2(1-d), 2(1+d)]. The support line P = 2 halves the window. Expected: d >= 2e-12 -> labels {(0,), UNDERFILL()} each with half
    the area and closure 0; d = 5e-13 (inside the eps = 1e-12 band) -> the operator must FLAG it (ambiguous >= 1 and an area
    closure gap), never return a silently incomplete answer.
-F2 one-sided vertex limits (GPT r6 T3): rows v1 = 2z, U1 = 1 and v2 = z, U2 = 4, k = 1; the vertex f = (1/2, 1) lies on row 1's
+F2 one-sided vertex limits: rows v1 = 2z, U1 = 1 and v2 = z, U2 = 4, k = 1; the vertex f = (1/2, 1) lies on row 1's
    support line; windows around it. Truth: exact engine on a 257^2 lattice; every lattice label must be an operator label, every
    operator label must hold at its witness, and the areas must close.
 F3 two-row duplicates and tied caps: F2 plus a bitwise duplicate of row 1 (same tables), k = 1, 2.

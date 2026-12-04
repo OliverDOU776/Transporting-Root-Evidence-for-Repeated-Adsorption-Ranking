@@ -1,4 +1,4 @@
-"""NIST curation facts and one worked row (generated/curation.tex), after the tkde_r1 reviews (app B6; PLAN 2026-12-01).
+"""NIST curation facts and one worked row (generated/curation.tex; PLAN 2026-12-01).
 Reads (read only) c13/data/nist.json + nist_inventory.json (CO2 pairs; code/prep/prepare_nist_rooted.py) and
 data/processed_nist_multi/nist_multi.json + nist_multi_inventory.json (other gas pairs; code/prep/prepare_nist_multi.py), and the
 pools through code/window/wcore.py. Worked row: material 63 of the Figure 1 pool (nistm CH4/N2 273 K).

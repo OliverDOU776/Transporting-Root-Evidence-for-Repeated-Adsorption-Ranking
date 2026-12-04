@@ -1,4 +1,4 @@
-"""Scale of a merged event cascade and the index's cap range (generated/cascade.tex), post hoc after the tkde_r1 reviews
+"""Scale of a merged event cascade and the index's cap range (generated/cascade.tex), post hoc
 (PLAN 2026-12-01). Reads the pools read-only through code/window/wcore.py; builds each global index once (code/collapse_cpp, as in
 the confirmatory run) only to read its first stored abscissa.
 Facts used (code/collapse_cpp/cindex.cpp, build loop): a cascade collects every pending event with z <= z_first (1 + 4 tol),

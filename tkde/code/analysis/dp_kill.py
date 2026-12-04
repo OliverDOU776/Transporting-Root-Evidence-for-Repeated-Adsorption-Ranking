@@ -17,7 +17,7 @@ import numpy as np
 import pandas as pd
 
 SEED, NPAIRS, MINW, KS = 20261128, 100_000, 10.0, (1, 10, 50)
-TOL = 1e-7  # v2 bug fix (2026-11-27): inclusive comparisons in ln S; logit(x) via 1-x loses digits when x ~ 1 (GPT r1 audit)
+TOL = 1e-7  # v2 bug fix (2026-11-27): inclusive comparisons in ln S; logit(x) via 1-x loses digits when x ~ 1
 t0 = time.time()
 src = Path(chemicals.__file__).parent / "Vapor Pressure" / "Landolt_antoine_V20.tsv"
 d = pd.read_csv(src, sep="\t")

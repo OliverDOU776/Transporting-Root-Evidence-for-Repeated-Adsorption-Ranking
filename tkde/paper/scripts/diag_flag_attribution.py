@@ -1,4 +1,4 @@
-"""Post hoc attribution (PLAN 2026-12-01, after tkde_r2) of every contact flag the per-window plans recorded in conf1: near-tangent in
+"""Post hoc attribution (PLAN 2026-12-01) of every contact flag the per-window plans recorded in conf1: near-tangent in
 5 nist CO2/H2 queries and tie-junction in 51 nistm CH4/H2 queries (all k = 50). For each flagged query, rebuilds window_cmp.sweep's
 sub-index at the recorded G_c exactly as coded, then again without the rows whose companion curves coincide with another row's on
 an initial interval (identical first-segment ratio r_j, from source records whose pure-gas tables share a first point), and also

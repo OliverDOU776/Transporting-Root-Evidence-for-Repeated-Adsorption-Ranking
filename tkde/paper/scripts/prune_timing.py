@@ -1,4 +1,4 @@
-"""Matched operator timing with and without cap pruning (db B4 of tkde_r1; PLAN 2026-12-01). The frozen operator
+"""Matched operator timing with and without cap pruning (PLAN 2026-12-01). The frozen operator
 (code/collapse_cpp/wop_cpp.window_labels_cpp, read-only import) reads its support lines from idx.R / idx.Rrank; a read-only proxy
 of the global index exposes every row as a support line (rank 1), i.e. the operator cuts by all caps instead of R_k. Lemma 4.1
 predicts identical labels and areas; the proxy run measures the operator time that pruning saves. Same windows and k as the

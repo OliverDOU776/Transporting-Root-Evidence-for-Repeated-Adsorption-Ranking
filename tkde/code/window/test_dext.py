@@ -1,5 +1,5 @@
 """Regression tests for the exact fixed-threshold verifier (wcore.dext) on hand-built PWL tables.
-Case 1 (GPT r3): q_a = (0,.1,2,2,2,2), q_b = (0,.5,1,2,3,4) at p = (0,.5,1,2,3,4), s = 1, z in [1,3]: max D = D(2) = log(2)/5 > 0.
+Case 1: q_a = (0,.1,2,2,2,2), q_b = (0,.5,1,2,3,4) at p = (0,.5,1,2,3,4), s = 1, z in [1,3]: max D = D(2) = log(2)/5 > 0.
 Case 2: gas-swapped minimum. Case 3: equality plateau. Case 4: cap endpoint (z beyond b's table -> -inf).
 Each case is also checked against 200,001-point dense sampling."""
 import sys, numpy as np
