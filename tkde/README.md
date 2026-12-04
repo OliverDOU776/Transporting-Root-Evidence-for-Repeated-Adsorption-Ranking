@@ -25,6 +25,7 @@ files from the result records in `results/`. The folder keeps the project's layo
 | `paper/scripts/` | macro and table generators, and the post hoc scripts that produced their non-confirmatory inputs |
 | `paper/generated/` | the macro files as used in the submitted manuscript |
 | `paper/figures/`, `paper/figdata/` | scripts and data for Figures 1-4, and the four figure PDFs |
+| `notes/` | the frozen confirmatory protocol (`PROTOCOL_window_v1.md`), the protocol's freeze entry from the project log (`PLAN.md`), and the list of comment-only edits made for this release (`comment_edits_20261204.tsv`) |
 | `Makefile`, `fetch_data.sh`, `requirements.txt` | build, data rebuild, Python packages |
 
 The manuscript sources are not included.
@@ -114,15 +115,17 @@ python -B paper/scripts/fixture_subfloor.py       # fixture.tex, results/analysi
 # need the NIST pools (bash fetch_data.sh first):
 python -B paper/scripts/make_curation_macros.py   # curation.tex
 python -B paper/scripts/make_cascade_bound.py     # cascade.tex, results/analysis/cascade_bound.json (about 30 s)
-# needs notes/PROTOCOL_window_v1.md, the frozen protocol, which is not part of this folder:
+# reads notes/PROTOCOL_window_v1.md, the frozen protocol:
 python -B paper/scripts/make_protocol_macros.py   # protocol.tex
 ```
 
 All except `make_cascade_bound.py` finish in a few seconds. Compare the result with the shipped copies, for example by
 regenerating in a copy of this folder and running `diff -r`. For this release the sequence was run in a clean copy, with the
-NIST and cDFT pools rebuilt by `fetch_data.sh` and the protocol file supplied separately. All 21 macro files and the derived
-intermediates (`timing_cells.json`, `conf1_cells.json`, `more_summary.json`, `cascade_bound.json`, `fixture_subfloor.json`,
-`results_summary.json`) came out byte-identical to the shipped copies.
+NIST and cDFT pools rebuilt by `fetch_data.sh`. All 21 macro files and the derived intermediates (`timing_cells.json`,
+`conf1_cells.json`, `more_summary.json`, `cascade_bound.json`, `fixture_subfloor.json`, `results_summary.json`) came out
+byte-identical to the shipped copies. On 2026-12-04, after the comment edits described under "Code versions", the sequence
+was run again in a fresh clone with the protocol file from `notes/` and the same NIST rebuild: the four libraries rebuilt to
+the hashes listed in the `Makefile`, the quickstart test passed, and no tracked file changed.
 
 ## Figures
 
@@ -238,8 +241,8 @@ python -P code/oracle2d_g5/run_g5.py 20261128 20261131 results/g5conf1 compare $
 ```
 
 `run_g5.py` accepts the confirmatory seeds (20261128, 20261131) only if `notes/PLAN.md` holds the freeze line for the
-sha256 of `notes/PROTOCOL_window_v1.md`. The notes are not part of this folder, so with those seeds it stops with a
-FileNotFoundError. Throwaway seeds run, e.g. `run_g5.py 4242 4243 results/g5smoke oracle 6` followed by `compare 6` (about
+sha256 of `notes/PROTOCOL_window_v1.md`. Both files are included (`notes/PLAN.md` holds only that freeze entry of the
+project log). Throwaway seeds also run, e.g. `run_g5.py 4242 4243 results/g5smoke oracle 6` followed by `compare 6` (about
 20 s). `python -B paper/scripts/g5_area_agree.py` then compares per-answer areas
 with the oracle (`results/analysis/g5_area_agree.json`).
 
@@ -305,7 +308,12 @@ python -B code/checks/filter_probe_synth.py code/collapse_cpp/libcindex_diag.so 
 
 All code here is the version that produced the frozen confirmatory results. The protocol was frozen on 2026-11-28 at
 03:07:07Z. The confirmatory launch log hashed every source, library and wrapper of the index, operator, harnesses and Antoine test; the
-current sources still match those hashes, and no file under `code/` changed after the freeze.
+sources matched those hashes until 2026-12-04, when the comments and docstrings of 33 files (14 under `code/`, 19 under
+`paper/scripts/`) were edited for this public release to remove internal process tags (tool and review-round labels). No
+code changed: the Python syntax trees are identical once docstrings are blanked, the C++ token streams are identical, and
+the rebuilt libraries keep the hashes below. `notes/comment_edits_20261204.tsv` lists each edited file with its sha256 before
+and after; the earlier versions are at commit 63fcff6 of this repository. The hashes below, and those in the gate logs under
+`results/window/logs/gates_v11/`, are the ones recorded before the edits (`cindex.cpp` and `wop.cpp` are among the edited files).
 - Index `cindex.cpp` v7k: sha256 `84b4cef5b45e...`, library `4a8fdff5fa6a...`.
 - Operator `wop.cpp` v5: `ca2e7ad0d914...`, library `42edc006744f...`.
 - 2D oracle: `driver.py` `13206feec0a9...`, `ocore.py` `4fa6c9ef045e...`, `xing.py` `25ccf838a462...`,
@@ -342,7 +350,8 @@ The final source reproduces the probe values; see "Floating-point filter probes"
 - `results/window/logs/gates_v11/` holds the eight gate-run outputs that `make_checks_macros.py` parses. They are the only
   log files in this folder.
 - `make_protocol_macros.py` asserts constants against `notes/PROTOCOL_window_v1.md`, and `run_g5.py` checks the freeze line
-  in `notes/PLAN.md`. Neither notes file is part of this folder. The frozen protocol file has sha256
-  `b2e5974eac70ee6e6f3e0eefead534db033c82ddcded5f3040dd9e9017ced799` (freeze line dated 2026-11-28T03:07:07Z).
+  in `notes/PLAN.md`. The protocol file is the frozen one, unchanged (sha256
+  `b2e5974eac70ee6e6f3e0eefead534db033c82ddcded5f3040dd9e9017ced799`, freeze line dated 2026-11-28T03:07:07Z). Other dated
+  "PLAN" references in code comments point to entries of the full project log, which is not included.
 - `code/baselines/ruptura_finite_pwl.hpp` is adapted from RUPTURA (MIT; notice in `code/baselines/RUPTURA_LICENSE.md`,
   provenance in `UPSTREAM_PROVENANCE.md`) and is compiled into the exact engine.
